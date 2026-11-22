@@ -1,0 +1,155 @@
+{
+  "date": "2026-11-22",
+  "githubBranch": "ba-thanh-chi-khang",
+  "driveFolder": "https://drive.google.com/drive/folders/1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
+  "documents": [
+    {
+      "name": "BaoCaoBanGiao_Khang",
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1SsaiAEc2F1JWWi3WqWkME5CEacD3-fiU",
+      "title": "BaoCaoBanGiao_Khang.docx",
+      "file_name": "BaoCaoBanGiao_Khang.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://docs.google.com/document/d/1SsaiAEc2F1JWWi3WqWkME5CEacD3-fiU/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+      "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1SsaiAEc2F1JWWi3WqWkME5CEacD3-fiU",
+        "title": "BaoCaoBanGiao_Khang.docx",
+        "file_name": "BaoCaoBanGiao_Khang.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1SsaiAEc2F1JWWi3WqWkME5CEacD3-fiU/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+        "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5"
+      }
+    },
+    {
+      "name": "T06_MoiTruong_DuLieuThu_Khang",
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1VsD3QHkxGKPiEatZqhFzRpe2xfYYfOwE",
+      "title": "T06_MoiTruong_DuLieuThu_Khang.docx",
+      "file_name": "T06_MoiTruong_DuLieuThu_Khang.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://docs.google.com/document/d/1VsD3QHkxGKPiEatZqhFzRpe2xfYYfOwE/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+      "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1VsD3QHkxGKPiEatZqhFzRpe2xfYYfOwE",
+        "title": "T06_MoiTruong_DuLieuThu_Khang.docx",
+        "file_name": "T06_MoiTruong_DuLieuThu_Khang.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1VsD3QHkxGKPiEatZqhFzRpe2xfYYfOwE/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+        "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5"
+      }
+    },
+    {
+      "name": "T08_BugReport_Khang",
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1UIeq7REuuvYg44msOBj2sLIjIOCGhFR_",
+      "title": "T08_BugReport_Khang.docx",
+      "file_name": "T08_BugReport_Khang.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://docs.google.com/document/d/1UIeq7REuuvYg44msOBj2sLIjIOCGhFR_/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+      "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1UIeq7REuuvYg44msOBj2sLIjIOCGhFR_",
+        "title": "T08_BugReport_Khang.docx",
+        "file_name": "T08_BugReport_Khang.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1UIeq7REuuvYg44msOBj2sLIjIOCGhFR_/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+        "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5"
+      }
+    },
+    {
+      "name": "T11_DeXuatCaiTien_Khang",
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1A6aKDdvBa_0qwXQ9hY196iBgWAclV7Hi",
+      "title": "T11_DeXuatCaiTien_Khang.docx",
+      "file_name": "T11_DeXuatCaiTien_Khang.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://docs.google.com/document/d/1A6aKDdvBa_0qwXQ9hY196iBgWAclV7Hi/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+      "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1A6aKDdvBa_0qwXQ9hY196iBgWAclV7Hi",
+        "title": "T11_DeXuatCaiTien_Khang.docx",
+        "file_name": "T11_DeXuatCaiTien_Khang.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1A6aKDdvBa_0qwXQ9hY196iBgWAclV7Hi/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+        "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5"
+      }
+    },
+    {
+      "name": "T13_HuongDanDashboard_Khang",
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1V-7qCg-1s59l_UUpdz4ao26tEyAqGE90",
+      "title": "T13_HuongDanDashboard_Khang.docx",
+      "file_name": "T13_HuongDanDashboard_Khang.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://docs.google.com/document/d/1V-7qCg-1s59l_UUpdz4ao26tEyAqGE90/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+      "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1V-7qCg-1s59l_UUpdz4ao26tEyAqGE90",
+        "title": "T13_HuongDanDashboard_Khang.docx",
+        "file_name": "T13_HuongDanDashboard_Khang.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1V-7qCg-1s59l_UUpdz4ao26tEyAqGE90/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+        "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5"
+      }
+    },
+    {
+      "name": "T18_Chuong5_Khang",
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1H8FDcH20nJHFUQVUifx-lWr-R-GITfeX",
+      "title": "T18_Chuong5_Khang.docx",
+      "file_name": "T18_Chuong5_Khang.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://docs.google.com/document/d/1H8FDcH20nJHFUQVUifx-lWr-R-GITfeX/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+      "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1H8FDcH20nJHFUQVUifx-lWr-R-GITfeX",
+        "title": "T18_Chuong5_Khang.docx",
+        "file_name": "T18_Chuong5_Khang.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1H8FDcH20nJHFUQVUifx-lWr-R-GITfeX/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+        "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5"
+      }
+    }
+  ],
+  "walkthrough": {
+    "accepted_input": "file_uri",
+    "success": true,
+    "id": "1mgeREelUrv67USHy2K8sVLLHAxFYotzb",
+    "title": "BT07_HoSoThuKy_Khang.docx",
+    "file_name": "BT07_HoSoThuKy_Khang.docx",
+    "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "url": "https://docs.google.com/document/d/1mgeREelUrv67USHy2K8sVLLHAxFYotzb/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+    "parent_id": "1brP2lwwajGk3fgKMjcYWNoKv4Lq-8guu",
+    "structuredContent": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1mgeREelUrv67USHy2K8sVLLHAxFYotzb",
+      "title": "BT07_HoSoThuKy_Khang.docx",
+      "file_name": "BT07_HoSoThuKy_Khang.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://docs.google.com/document/d/1mgeREelUrv67USHy2K8sVLLHAxFYotzb/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+      "parent_id": "1brP2lwwajGk3fgKMjcYWNoKv4Lq-8guu"
+    }
+  },
+  "dashboard": "https://drive.google.com/file/d/1KUIAY33NQTpMori8lkU9hFBVqdrOXRPF/view?usp=drivesdk",
+  "trackerSubmission": "NOT_SUBMITTED: signedIn=false"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "3523d840-7983-4d45-8dee-627b4c9d6342",
+    "task_id": "BT06",
+    "author": "Nguyễn Công Thành",
+    "summary": "Hoàn thành chuẩn bị rà soát yêu cầu và mã luồng tạo đơn (BT06) trên commit tham chiếu 8f56909e3088f2d9712ef65f5ddaab11275d64ea (nhánh main BranchFlow). Đã đối chiếu đủ 18 tiêu chí W01–W18, ghi nhận 9 quan sát độc lập (QS-01..QS-09) và 6 câu hỏi làm rõ (CH-01..CH-06) cho phiên Walkthrough dự kiến 17/12/2026; phân biệt rõ quan sát độc lập với kết luận của nhóm và giữ nguyên trạng thái Chờ rà soát trong checklist-walkthrough.md. Đã đẩy bản .md lên nhánh nguyen-cong-thanh (commit 8505e7f) và tải bản .docx lên Google Drive (02 - Walkthrough).",
+    "github_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/blob/nguyen-cong-thanh/bai-tap/walkthrough/ra-soat-luong-tao-don-thanh.md",
+    "drive_url": "https://drive.google.com/file/d/1Wb_jJrY7yfhrosHRuG87ULQETGRqx5-d/view",
+    "created_at": "2026-11-21 01:46:52",
+    "title": "Rà soát yêu cầu và mã luồng tạo đơn",
+    "reviews": []
+  },
+  {
+    "id": "bt04-preparation-20261118",
+    "task_id": "BT04",
+    "author": "Nguyễn Đặng Hòa Thuận",
+    "summary": "Đã chuẩn bị kế hoạch và checklist Walkthrough cho luồng tạo đơn, đối chiếu mã nguồn phiên bản 8f56909e3088f2d9712ef65f5ddaab11275d64ea. Phiên dự kiến trực tuyến lúc 08:00 ngày 17/12/2026. Nhóm chưa xác nhận nền tảng, liên kết họp hoặc việc gửi tài liệu; phiên và kết quả rà soát chưa diễn ra. Checklist: https://drive.google.com/file/d/15oYXFOzplJM-9Ao5AlhUBzyeqiIRQBhS/view?usp=drivesdk",
+    "github_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/commit/02fd8810af7e1417c408fc8e7069f0847fbf919c",
+    "drive_url": "https://drive.google.com/file/d/1RZQmHukjOxt4lfiW7L485PVCAPRkLYTy/view?usp=drivesdk",
+    "created_at": "2026-11-18 02:26:27",
+    "title": "Chuẩn bị kế hoạch và phạm vi Walkthrough",
+    "reviews": [
+      {
+        "id": "16718453-a0ff-401d-835c-c4b0cb7dbb3b",
+        "report_id": "bt04-preparation-20261118",
+        "verdict": "approved",
+        "feedback": "Đạt yêu cầu đối với task chuẩn bị: kế hoạch xác định mục tiêu, phạm vi, tài liệu, phân công và ba tình huống; checklist có 18 mục, vị trí tham chiếu và mẫu ghi nhận. Đã có bản DOCX trong thư mục Walkthrough trên Drive. Trước phiên, nhóm trưởng cần xác nhận nền tảng và liên kết họp, chia sẻ tài liệu, đối chiếu lại phiên bản mã và thời hạn bài tập. Phiên dự kiến trực tuyến lúc 08:00 ngày 17/12/2026; chưa có kết quả họp hoặc kết luận kiểm thử. Duyệt này chỉ xác nhận sản phẩm chuẩn bị, các task thực hiện phiên và biên bản vẫn theo dõi riêng.",
+        "created_at": "2026-11-18 02:45:01"
+      }
+    ]
+  }
+]

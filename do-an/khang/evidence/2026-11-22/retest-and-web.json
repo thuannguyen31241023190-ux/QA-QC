@@ -1,0 +1,139 @@
+[
+  {
+    "id": "RT-001",
+    "name": "Employee API session for retest",
+    "expected": "200",
+    "actual": "200",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:55:57.258729+00:00"
+  },
+  {
+    "id": "RT-002",
+    "name": "Retest KH-085 cancelled order report rejected",
+    "expected": "409",
+    "actual": "409",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:55:57.421202+00:00",
+    "retests": "KH-085",
+    "orderId": 369,
+    "problem": {
+      "type": "https://tools.ietf.org/html/rfc9110#section-15.5.10",
+      "title": "Conflict",
+      "status": 409,
+      "detail": "Chỉ có thể báo sai với đơn đã hoàn tất.",
+      "traceId": "0HNQ80AGGPP3I:0000006B"
+    }
+  },
+  {
+    "id": "RT-003",
+    "name": "Logout API retest session",
+    "expected": "204",
+    "actual": "204",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:55:57.590056+00:00"
+  },
+  {
+    "id": "WEB-EMPLOYEE",
+    "name": "HTTP Web login and role landing EMPLOYEE",
+    "expected": "/employee",
+    "actual": "/employee",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:55:59.571782+00:00",
+    "httpStatus": 200,
+    "note": "SSR HTML only; not interactive browser UI"
+  },
+  {
+    "id": "COOKIE-EMPLOYEE",
+    "name": "Auth cookie flags EMPLOYEE",
+    "expected": "Secure HttpOnly Lax",
+    "actual": "{'secure': True, 'HttpOnly': True, 'SameSite': 'lax'}",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:55:59.572780+00:00"
+  },
+  {
+    "id": "WEB-LOGOUT-EMPLOYEE",
+    "name": "HTTP Web logout EMPLOYEE",
+    "expected": "/login",
+    "actual": "/login",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:56:00.015529+00:00"
+  },
+  {
+    "id": "WEB-BRANCH_ADMIN",
+    "name": "HTTP Web login and role landing BRANCH_ADMIN",
+    "expected": "/admin",
+    "actual": "/admin",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:56:00.806773+00:00",
+    "httpStatus": 200,
+    "note": "SSR HTML only; not interactive browser UI"
+  },
+  {
+    "id": "COOKIE-BRANCH_ADMIN",
+    "name": "Auth cookie flags BRANCH_ADMIN",
+    "expected": "Secure HttpOnly Lax",
+    "actual": "{'secure': True, 'HttpOnly': True, 'SameSite': 'lax'}",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:56:00.807758+00:00"
+  },
+  {
+    "id": "WEB-LOGOUT-BRANCH_ADMIN",
+    "name": "HTTP Web logout BRANCH_ADMIN",
+    "expected": "/login",
+    "actual": "/login",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:56:01.156405+00:00"
+  },
+  {
+    "id": "WEB-SYSTEM_ADMIN",
+    "name": "HTTP Web login and role landing SYSTEM_ADMIN",
+    "expected": "/admin",
+    "actual": "/admin",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:56:03.308925+00:00",
+    "httpStatus": 200,
+    "note": "SSR HTML only; not interactive browser UI"
+  },
+  {
+    "id": "COOKIE-SYSTEM_ADMIN",
+    "name": "Auth cookie flags SYSTEM_ADMIN",
+    "expected": "Secure HttpOnly Lax",
+    "actual": "{'secure': True, 'HttpOnly': True, 'SameSite': 'lax'}",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:56:03.309903+00:00"
+  },
+  {
+    "id": "WEB-LOGOUT-SYSTEM_ADMIN",
+    "name": "HTTP Web logout SYSTEM_ADMIN",
+    "expected": "/login",
+    "actual": "/login",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:56:03.636363+00:00"
+  },
+  {
+    "id": "WEB-OWNER",
+    "name": "HTTP Web login and role landing OWNER",
+    "expected": "/owner",
+    "actual": "/owner",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:56:04.587665+00:00",
+    "httpStatus": 200,
+    "note": "SSR HTML only; not interactive browser UI"
+  },
+  {
+    "id": "COOKIE-OWNER",
+    "name": "Auth cookie flags OWNER",
+    "expected": "Secure HttpOnly Lax",
+    "actual": "{'secure': True, 'HttpOnly': True, 'SameSite': 'lax'}",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:56:04.588665+00:00"
+  },
+  {
+    "id": "WEB-LOGOUT-OWNER",
+    "name": "HTTP Web logout OWNER",
+    "expected": "/login",
+    "actual": "/login",
+    "result": "PASS",
+    "checkedAtUtc": "2026-11-22T10:56:04.902216+00:00"
+  }
+]

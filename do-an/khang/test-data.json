@@ -1,0 +1,71 @@
+{
+  "label": "SQA-KH-20261122",
+  "environment": "https://branchflow-team-web-khang153.azurewebsites.net",
+  "branchId": 1,
+  "outsideBranchId": 2,
+  "accounts": [
+    {
+      "username": "demo.employee.a",
+      "role": "EMPLOYEE",
+      "userId": 6
+    },
+    {
+      "username": "demo.branchadmin.01",
+      "role": "BRANCH_ADMIN",
+      "userId": 3
+    },
+    {
+      "username": "demo.systemadmin",
+      "role": "SYSTEM_ADMIN",
+      "userId": 2
+    },
+    {
+      "username": "demo.owner",
+      "role": "OWNER",
+      "userId": 1
+    }
+  ],
+  "selectedCatalogData": {
+    "productId": 11,
+    "productName": "ĐÁ ME ĐẬU PHỘNG",
+    "productSize": {
+      "id": 27,
+      "sizeId": 3,
+      "sizeName": "500ML",
+      "price": 22000.0
+    },
+    "topping": {
+      "id": 3,
+      "name": "Demo - Pudding",
+      "unitPrice": 8000.0,
+      "maxQuantity": 3
+    }
+  },
+  "validOrderRequest": {
+    "branchId": 1,
+    "items": [
+      {
+        "productSizeId": 27,
+        "quantity": 1,
+        "toppings": [
+          {
+            "toppingId": 3,
+            "quantity": 1
+          }
+        ],
+        "noteOptionIds": []
+      }
+    ]
+  },
+  "createdOrder": {
+    "id": 369,
+    "code": "BF-DEMO-01-20261122-0001",
+    "branchId": 1,
+    "businessDate": "2026-11-22",
+    "totalAmount": 30000.0,
+    "status": "COMPLETED",
+    "createdAt": "2026-11-22T10:54:39.8657786+00:00"
+  },
+  "finalStatus": "CANCELLED",
+  "note": "No password or token. Existing accounts and catalog reused; only one synthetic order created and cancelled. Catalog IDs must be refreshed before rerunning."
+}

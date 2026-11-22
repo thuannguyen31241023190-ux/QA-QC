@@ -1,0 +1,97 @@
+﻿id,group,name,role,method,path,expected,actual,result,checkedAtUtc
+KH-001,Web,Web login returns HTML over HTTPS,ANONYMOUS,GET,/login,200,200,PASS,2026-11-22T10:54:27.755207+00:00
+KH-002,Web,Login form and CSRF token present in HTML,ANONYMOUS,ASSERT,captured-response,login form + verification token,present,PASS,2026-11-22T10:54:27.758058+00:00
+KH-003,Auth,Management requires authentication,ANONYMOUS,GET,/api/management/branches,401,401,PASS,2026-11-22T10:54:27.914507+00:00
+KH-004,Auth,Current identity requires authentication,ANONYMOUS,GET,/api/auth/me,401,401,PASS,2026-11-22T10:54:28.040764+00:00
+KH-005,Auth,Menu requires authentication,ANONYMOUS,GET,/api/order-menu?branchId=1,401,401,PASS,2026-11-22T10:54:28.668662+00:00
+KH-006,Auth,Login EMPLOYEE,EMPLOYEE,POST,/api/auth/login,200,200,PASS,2026-11-22T10:54:29.059014+00:00
+KH-007,Auth,Identity EMPLOYEE,EMPLOYEE,GET,/api/auth/me,200,200,PASS,2026-11-22T10:54:29.302380+00:00
+KH-008,Auth,Identity role matches EMPLOYEE,ANONYMOUS,ASSERT,captured-response,EMPLOYEE,EMPLOYEE,PASS,2026-11-22T10:54:29.303887+00:00
+KH-009,Auth,Login BRANCH_ADMIN,BRANCH_ADMIN,POST,/api/auth/login,200,200,PASS,2026-11-22T10:54:29.680567+00:00
+KH-010,Auth,Identity BRANCH_ADMIN,BRANCH_ADMIN,GET,/api/auth/me,200,200,PASS,2026-11-22T10:54:29.815806+00:00
+KH-011,Auth,Identity role matches BRANCH_ADMIN,ANONYMOUS,ASSERT,captured-response,BRANCH_ADMIN,BRANCH_ADMIN,PASS,2026-11-22T10:54:29.817808+00:00
+KH-012,Auth,Login SYSTEM_ADMIN,SYSTEM_ADMIN,POST,/api/auth/login,200,200,PASS,2026-11-22T10:54:30.163142+00:00
+KH-013,Auth,Identity SYSTEM_ADMIN,SYSTEM_ADMIN,GET,/api/auth/me,200,200,PASS,2026-11-22T10:54:30.297546+00:00
+KH-014,Auth,Identity role matches SYSTEM_ADMIN,ANONYMOUS,ASSERT,captured-response,SYSTEM_ADMIN,SYSTEM_ADMIN,PASS,2026-11-22T10:54:30.299548+00:00
+KH-015,Auth,Login OWNER,OWNER,POST,/api/auth/login,200,200,PASS,2026-11-22T10:54:30.629183+00:00
+KH-016,Auth,Identity OWNER,OWNER,GET,/api/auth/me,200,200,PASS,2026-11-22T10:54:30.765065+00:00
+KH-017,Auth,Identity role matches OWNER,ANONYMOUS,ASSERT,captured-response,OWNER,OWNER,PASS,2026-11-22T10:54:30.768066+00:00
+KH-018,Scope,Accessible management branches EMPLOYEE,EMPLOYEE,GET,/api/management/branches,200,200,PASS,2026-11-22T10:54:31.478131+00:00
+KH-019,Scope,Accessible management branches BRANCH_ADMIN,BRANCH_ADMIN,GET,/api/management/branches,200,200,PASS,2026-11-22T10:54:31.715530+00:00
+KH-020,Scope,Accessible management branches SYSTEM_ADMIN,SYSTEM_ADMIN,GET,/api/management/branches,200,200,PASS,2026-11-22T10:54:31.878279+00:00
+KH-021,Scope,Accessible management branches OWNER,OWNER,GET,/api/management/branches,200,200,PASS,2026-11-22T10:54:32.049673+00:00
+KH-022,Scope,Single branch scope EMPLOYEE,ANONYMOUS,ASSERT,captured-response,BF-DEMO-01,BF-DEMO-01,PASS,2026-11-22T10:54:32.051653+00:00
+KH-023,Scope,Outside branch stock denied EMPLOYEE,EMPLOYEE,GET,/api/management/branches/2/stock,403,403,PASS,2026-11-22T10:54:32.245125+00:00
+KH-024,Scope,Single branch scope BRANCH_ADMIN,ANONYMOUS,ASSERT,captured-response,BF-DEMO-01,BF-DEMO-01,PASS,2026-11-22T10:54:32.247626+00:00
+KH-025,Scope,Outside branch stock denied BRANCH_ADMIN,BRANCH_ADMIN,GET,/api/management/branches/2/stock,403,403,PASS,2026-11-22T10:54:32.441995+00:00
+KH-026,Scope,Owner cannot read account management,OWNER,GET,/api/management/users,403,403,PASS,2026-11-22T10:54:32.599028+00:00
+KH-027,Scope,Employee cannot read account management,EMPLOYEE,GET,/api/management/users,403,403,PASS,2026-11-22T10:54:32.749343+00:00
+KH-028,Scope,Owner cannot create branch,OWNER,POST,/api/management/branches,403,403,PASS,2026-11-22T10:54:32.929152+00:00
+KH-029,Scope,Branch admin cannot create assignment,BRANCH_ADMIN,POST,/api/management/assignments,403,403,PASS,2026-11-22T10:54:33.069599+00:00
+KH-030,Scope,Only Employee can create order OWNER,OWNER,POST,/api/orders,403,403,PASS,2026-11-22T10:54:33.214709+00:00
+KH-031,Scope,Only Employee can create order SYSTEM_ADMIN,SYSTEM_ADMIN,POST,/api/orders,403,403,PASS,2026-11-22T10:54:33.365715+00:00
+KH-032,Scope,Only Employee can create order BRANCH_ADMIN,BRANCH_ADMIN,POST,/api/orders,403,403,PASS,2026-11-22T10:54:33.521260+00:00
+KH-033,Input,Menu missing branch rejected,EMPLOYEE,GET,/api/order-menu,400,400,PASS,2026-11-22T10:54:33.693766+00:00
+KH-034,Input,Menu invalid branch rejected,EMPLOYEE,GET,/api/order-menu?branchId=0,400,400,PASS,2026-11-22T10:54:33.868982+00:00
+KH-035,Scope,Menu outside branch denied,EMPLOYEE,GET,/api/order-menu?branchId=2,403,403,PASS,2026-11-22T10:54:34.057170+00:00
+KH-036,Menu,Employee menu own branch,EMPLOYEE,GET,/api/order-menu?branchId=1,200,200,PASS,2026-11-22T10:54:34.685790+00:00
+KH-037,Input,Branch zero rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:34.878303+00:00
+KH-038,Input,Empty cart rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:35.161707+00:00
+KH-039,Input,Null item list rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:35.328683+00:00
+KH-040,Input,Null cart item rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:35.519306+00:00
+KH-041,Input,Missing product size rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:35.846282+00:00
+KH-042,Input,Quantity zero rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:36.171224+00:00
+KH-043,Input,Quantity negative rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:36.512989+00:00
+KH-044,Input,Quantity above 999 rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:36.716023+00:00
+KH-045,Input,More than 100 lines rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:36.945126+00:00
+KH-046,Input,Unknown client price field rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:37.141857+00:00
+KH-047,Input,Unknown line price field rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:37.328377+00:00
+KH-048,Input,Unknown note ID rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:37.517759+00:00
+KH-049,Input,Null topping list rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:37.666932+00:00
+KH-050,Input,Four toppings per cup rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:37.901916+00:00
+KH-051,Input,Duplicate topping rejected,EMPLOYEE,POST,/api/orders,400,400,PASS,2026-11-22T10:54:38.176635+00:00
+KH-052,Scope,Order outside branch denied,EMPLOYEE,POST,/api/orders,403,403,PASS,2026-11-22T10:54:38.321178+00:00
+KH-053,Orders,Own order list,EMPLOYEE,GET,/api/orders/mine,200,200,PASS,2026-11-22T10:54:38.743833+00:00
+KH-054,Input,Oversized order search rejected,EMPLOYEE,GET,/api/orders/mine?keyword=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,400,400,PASS,2026-11-22T10:54:38.944942+00:00
+KH-055,Inventory,Read stock before sale,EMPLOYEE,GET,/api/management/branches/1/stock,200,200,PASS,2026-11-22T10:54:39.347371+00:00
+KH-056,Revenue,Revenue before test order,OWNER,GET,/api/management/revenue?branchId=1&from=2026-11-22&to=2026-11-22,200,200,PASS,2026-11-22T10:54:39.670988+00:00
+KH-057,Orders,Create one synthetic test order,EMPLOYEE,POST,/api/orders,201,201,PASS,2026-11-22T10:54:40.244885+00:00
+KH-058,Orders,Server calculates catalog price,ANONYMOUS,ASSERT,captured-response,30000.0,30000.0,PASS,2026-11-22T10:54:40.248884+00:00
+KH-059,Orders,Business date uses UTC plus seven,ANONYMOUS,ASSERT,captured-response,2026-11-22,2026-11-22,PASS,2026-11-22T10:54:40.250885+00:00
+KH-060,Orders,Read own new order,EMPLOYEE,GET,/api/orders/369,200,200,PASS,2026-11-22T10:54:40.764983+00:00
+KH-061,Orders,Order snapshot retains product name,ANONYMOUS,ASSERT,captured-response,ĐÁ ME ĐẬU PHỘNG,ĐÁ ME ĐẬU PHỘNG,PASS,2026-11-22T10:54:40.770003+00:00
+KH-062,Inventory,Read stock after sale,EMPLOYEE,GET,/api/management/branches/1/stock,200,200,PASS,2026-11-22T10:54:40.952731+00:00
+KH-063,Inventory,Sale does not automatically deduct inventory,ANONYMOUS,ASSERT,captured-response,stock unchanged,unchanged,PASS,2026-11-22T10:54:40.957238+00:00
+KH-064,Input,Blank order report reason rejected,EMPLOYEE,POST,/api/orders/369/report,400,400,PASS,2026-11-22T10:54:41.182348+00:00
+KH-065,Reports,Report own synthetic order,EMPLOYEE,POST,/api/orders/369/report,200,200,PASS,2026-11-22T10:54:41.406391+00:00
+KH-066,Reports,Duplicate pending report blocked,EMPLOYEE,POST,/api/orders/369/report,409,409,PASS,2026-11-22T10:54:41.552833+00:00
+KH-067,Reports,Report leaves sale completed,EMPLOYEE,GET,/api/orders/369,200,200,PASS,2026-11-22T10:54:41.735236+00:00
+KH-068,Reports,Report leaves status and total unchanged,ANONYMOUS,ASSERT,captured-response,COMPLETED and unchanged total,COMPLETED 30000.0,PASS,2026-11-22T10:54:41.741241+00:00
+KH-069,Reports,Admin sees pending reports,BRANCH_ADMIN,GET,/api/management/orders/reported?branchId=1,200,200,PASS,2026-11-22T10:54:42.016920+00:00
+KH-070,Reports,New report appears in admin queue,ANONYMOUS,ASSERT,captured-response,369,[369],PASS,2026-11-22T10:54:42.021959+00:00
+KH-071,Orders,Admin reads test order,BRANCH_ADMIN,GET,/api/management/orders/369,200,200,PASS,2026-11-22T10:54:42.522839+00:00
+KH-072,Input,Blank adjustment reason rejected,BRANCH_ADMIN,PUT,/api/management/orders/369,400,400,PASS,2026-11-22T10:54:42.744744+00:00
+KH-073,Orders,Admin adjusts quantity on test order,BRANCH_ADMIN,PUT,/api/management/orders/369,200,200,PASS,2026-11-22T10:54:43.225234+00:00
+KH-074,Concurrency,Stale adjustment version rejected,BRANCH_ADMIN,PUT,/api/management/orders/369,409,409,PASS,2026-11-22T10:54:43.466226+00:00
+KH-075,Orders,Read adjusted order,BRANCH_ADMIN,GET,/api/management/orders/369,200,200,PASS,2026-11-22T10:54:43.710827+00:00
+KH-076,Orders,Adjusted total uses saved snapshot,ANONYMOUS,ASSERT,captured-response,60000.0,60000.0,PASS,2026-11-22T10:54:43.715337+00:00
+KH-077,Reports,Adjustment resolves pending report,ANONYMOUS,ASSERT,captured-response,False,False,PASS,2026-11-22T10:54:43.718337+00:00
+KH-078,Revenue,Revenue includes adjusted test sale,OWNER,GET,/api/management/revenue?branchId=1&from=2026-11-22&to=2026-11-22,200,200,PASS,2026-11-22T10:54:43.894746+00:00
+KH-079,Revenue,Revenue delta equals adjusted order,ANONYMOUS,ASSERT,captured-response,60000.0,60000.0,PASS,2026-11-22T10:54:43.899752+00:00
+KH-080,Scope,Owner cannot cancel test order,OWNER,POST,/api/management/orders/369/cancel,403,403,PASS,2026-11-22T10:54:44.059348+00:00
+KH-081,Input,Blank cancellation reason rejected,BRANCH_ADMIN,POST,/api/management/orders/369/cancel,400,400,PASS,2026-11-22T10:54:44.444151+00:00
+KH-082,Orders,Cancel only this run synthetic order,BRANCH_ADMIN,POST,/api/management/orders/369/cancel,200,200,PASS,2026-11-22T10:54:44.676341+00:00
+KH-083,Orders,Read cancelled test order,BRANCH_ADMIN,GET,/api/management/orders/369,200,200,PASS,2026-11-22T10:54:44.885815+00:00
+KH-084,Orders,Cancellation retained audit history,ANONYMOUS,ASSERT,captured-response,CANCELLED and at least two history rows,CANCELLED history=2,PASS,2026-11-22T10:54:44.891815+00:00
+KH-085,Reports,Cancelled order cannot be reported,EMPLOYEE,POST,/api/orders/369/report,409,0,FAIL,2026-11-22T10:55:03.517549+00:00
+KH-086,Revenue,Revenue after cancellation,OWNER,GET,/api/management/revenue?branchId=1&from=2026-11-22&to=2026-11-22,200,200,PASS,2026-11-22T10:55:03.732422+00:00
+KH-087,Revenue,Cancelled order excluded from revenue,ANONYMOUS,ASSERT,captured-response,0,0,PASS,2026-11-22T10:55:03.737932+00:00
+KH-088,Orders,Cancelled order cannot be adjusted,BRANCH_ADMIN,PUT,/api/management/orders/369,409,409,PASS,2026-11-22T10:55:03.914060+00:00
+KH-089,Auth,Logout EMPLOYEE,EMPLOYEE,POST,/api/auth/logout,204,204,PASS,2026-11-22T10:55:04.124619+00:00
+KH-090,Auth,Revoked token denied EMPLOYEE,EMPLOYEE,GET,/api/auth/me,401,401,PASS,2026-11-22T10:55:04.282610+00:00
+KH-091,Auth,Logout BRANCH_ADMIN,BRANCH_ADMIN,POST,/api/auth/logout,204,204,PASS,2026-11-22T10:55:04.489263+00:00
+KH-092,Auth,Revoked token denied BRANCH_ADMIN,BRANCH_ADMIN,GET,/api/auth/me,401,401,PASS,2026-11-22T10:55:04.784568+00:00
+KH-093,Auth,Logout SYSTEM_ADMIN,SYSTEM_ADMIN,POST,/api/auth/logout,204,204,PASS,2026-11-22T10:55:04.957535+00:00
+KH-094,Auth,Revoked token denied SYSTEM_ADMIN,SYSTEM_ADMIN,GET,/api/auth/me,401,401,PASS,2026-11-22T10:55:05.096951+00:00
+KH-095,Auth,Logout OWNER,OWNER,POST,/api/auth/logout,204,204,PASS,2026-11-22T10:55:05.275889+00:00
+KH-096,Auth,Revoked token denied OWNER,OWNER,GET,/api/auth/me,401,401,PASS,2026-11-22T10:55:05.408049+00:00

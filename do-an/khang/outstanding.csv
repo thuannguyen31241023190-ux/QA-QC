@@ -1,0 +1,11 @@
+﻿id,tasks,work,owner,status,reason
+P01,T06,Nhóm trưởng xác nhận phạm vi T01 và phiên bản deploy hiện tại,Thuận và người vận hành,Chờ xác nhận,T01 vẫn todo; SHA nguồn main không chứng thực binary Azure
+P02,T06,Diễn tập backup và restore trên bản sao riêng,Người quản trị DB,Chưa thực hiện,Không có quyền SQL/Azure và bản sao lưu trong phiên làm việc
+P03,T06 T13,Kiểm thử UI tương tác và responsive trên trình duyệt,Khang phối hợp Thành,Chưa thực hiện,Browser tích hợp không khả dụng; không suy ra từ SSR HTML
+P04,T08 T13,Nhận test case T05 và nhật ký T07 chính thức,Thành,Chờ đầu vào,Bộ 108 kiểm tra hỗ trợ không thay sản phẩm hoặc nghiệm thu T07
+P05,T08,Retest lỗi mới hoặc bản sửa nếu có,Khang phối hợp người sửa,Chưa phát sinh trong lượt này,Chưa có lỗi nghiệp vụ được xác nhận; không lập lỗi giả
+P06,T11 T18,Đối chiếu đánh giá T09 và chốt ưu tiên nguồn lực,Thuần và nhóm trưởng,Chờ đầu vào,T09 đang todo; chủ trì và effort ở kế hoạch là đề xuất
+P07,T13,Nhập xuất kho hợp lệ và chặn xuất vượt tồn trên fixture riêng,Thành phối hợp Khang,Chưa thực hiện,Chỉ đọc tồn kho và xác minh bán hàng không trừ kho
+P08,BT07,Xác nhận lịch nền tảng phiên bản và họp Walkthrough thật,Thuận cùng nhóm,Chưa thực hiện,Lịch dự kiến 08 giờ 17/12/2026; chưa có biên bản hoặc tham dự thực tế
+P09,BT07,Chốt quyết định người xử lý và hạn cho QS01 đến QS09,Cả nhóm trong phiên,Chờ phiên,Quan sát của Thành chưa phải kết luận tập thể
+P10,T06 T08 T11 T13 T18 BT07,Gửi báo cáo và chuyển trạng thái trên trang quản lý,Khang sau đăng nhập,Chưa gửi trên trang,API session hiện signedIn false; không có phiên được phép cập nhật

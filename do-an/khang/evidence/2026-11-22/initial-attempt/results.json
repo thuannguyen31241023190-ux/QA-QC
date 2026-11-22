@@ -1,0 +1,327 @@
+{
+  "startedAtUtc": "2026-11-22T10:51:59.585082+00:00",
+  "checkedAtUtc": "2026-11-22T10:53:23.198499+00:00",
+  "sourceReferenceSha": "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+  "deployedSha": "UNCONFIRMED",
+  "webBaseUrl": "https://branchflow-team-web-khang153.azurewebsites.net",
+  "apiBaseUrl": "https://branchflow-team-api-khang153.azurewebsites.net",
+  "scope": "HTTP/API technical checks only; no browser UI acceptance or stakeholder UAT",
+  "results": [
+    {
+      "id": "KH-001",
+      "name": "Web login returns HTML over HTTPS",
+      "group": "Web",
+      "method": "GET",
+      "path": "/login",
+      "role": "ANONYMOUS",
+      "expected": "200",
+      "actual": "200",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:52:00.191654+00:00",
+      "elapsedMs": 516
+    },
+    {
+      "id": "KH-002",
+      "name": "Login form and CSRF token present in HTML",
+      "group": "Web",
+      "method": "ASSERT",
+      "path": "captured-response",
+      "role": "ANONYMOUS",
+      "expected": "login form + verification token",
+      "actual": "present",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:52:00.192654+00:00"
+    },
+    {
+      "id": "KH-003",
+      "name": "Management requires authentication",
+      "group": "Auth",
+      "method": "GET",
+      "path": "/api/management/branches",
+      "role": "ANONYMOUS",
+      "expected": "401",
+      "actual": "401",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:52:01.720922+00:00",
+      "elapsedMs": 1516,
+      "responseProblem": {
+        "title": "Chưa xác thực",
+        "status": 401,
+        "detail": "Vui lòng đăng nhập lại."
+      }
+    },
+    {
+      "id": "KH-004",
+      "name": "Current identity requires authentication",
+      "group": "Auth",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "role": "ANONYMOUS",
+      "expected": "401",
+      "actual": "401",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:52:01.981334+00:00",
+      "elapsedMs": 266,
+      "responseProblem": {
+        "title": "Chưa xác thực",
+        "status": 401,
+        "detail": "Vui lòng đăng nhập lại."
+      }
+    },
+    {
+      "id": "KH-005",
+      "name": "Menu requires authentication",
+      "group": "Auth",
+      "method": "GET",
+      "path": "/api/order-menu?branchId=1",
+      "role": "ANONYMOUS",
+      "expected": "401",
+      "actual": "401",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:52:02.264540+00:00",
+      "elapsedMs": 281,
+      "responseProblem": {
+        "title": "Chưa xác thực",
+        "status": 401,
+        "detail": "Vui lòng đăng nhập lại."
+      }
+    },
+    {
+      "id": "KH-006",
+      "name": "Login EMPLOYEE",
+      "group": "Auth",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "role": "EMPLOYEE",
+      "expected": "200",
+      "actual": "0",
+      "result": "FAIL",
+      "checkedAtUtc": "2026-11-22T10:52:47.356796+00:00"
+    },
+    {
+      "id": "KH-007",
+      "name": "Login BRANCH_ADMIN",
+      "group": "Auth",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "role": "BRANCH_ADMIN",
+      "expected": "200",
+      "actual": "200",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:19.329289+00:00"
+    },
+    {
+      "id": "KH-008",
+      "name": "Identity BRANCH_ADMIN",
+      "group": "Auth",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "role": "BRANCH_ADMIN",
+      "expected": "200",
+      "actual": "200",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:21.095623+00:00",
+      "elapsedMs": 1766
+    },
+    {
+      "id": "KH-009",
+      "name": "Identity role matches BRANCH_ADMIN",
+      "group": "Auth",
+      "method": "ASSERT",
+      "path": "captured-response",
+      "role": "ANONYMOUS",
+      "expected": "BRANCH_ADMIN",
+      "actual": "BRANCH_ADMIN",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:21.096628+00:00"
+    },
+    {
+      "id": "KH-010",
+      "name": "Login SYSTEM_ADMIN",
+      "group": "Auth",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "role": "SYSTEM_ADMIN",
+      "expected": "200",
+      "actual": "200",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:21.455092+00:00"
+    },
+    {
+      "id": "KH-011",
+      "name": "Identity SYSTEM_ADMIN",
+      "group": "Auth",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "role": "SYSTEM_ADMIN",
+      "expected": "200",
+      "actual": "200",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:21.655011+00:00",
+      "elapsedMs": 203
+    },
+    {
+      "id": "KH-012",
+      "name": "Identity role matches SYSTEM_ADMIN",
+      "group": "Auth",
+      "method": "ASSERT",
+      "path": "captured-response",
+      "role": "ANONYMOUS",
+      "expected": "SYSTEM_ADMIN",
+      "actual": "SYSTEM_ADMIN",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:21.656995+00:00"
+    },
+    {
+      "id": "KH-013",
+      "name": "Login OWNER",
+      "group": "Auth",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "role": "OWNER",
+      "expected": "200",
+      "actual": "200",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:22.047799+00:00"
+    },
+    {
+      "id": "KH-014",
+      "name": "Identity OWNER",
+      "group": "Auth",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "role": "OWNER",
+      "expected": "200",
+      "actual": "200",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:22.202253+00:00",
+      "elapsedMs": 156
+    },
+    {
+      "id": "KH-015",
+      "name": "Identity role matches OWNER",
+      "group": "Auth",
+      "method": "ASSERT",
+      "path": "captured-response",
+      "role": "ANONYMOUS",
+      "expected": "OWNER",
+      "actual": "OWNER",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:22.204761+00:00"
+    },
+    {
+      "id": "KH-016",
+      "name": "Logout BRANCH_ADMIN",
+      "group": "Auth",
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "role": "BRANCH_ADMIN",
+      "expected": "204",
+      "actual": "204",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:22.484506+00:00",
+      "elapsedMs": 282
+    },
+    {
+      "id": "KH-017",
+      "name": "Revoked token denied BRANCH_ADMIN",
+      "group": "Auth",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "role": "BRANCH_ADMIN",
+      "expected": "401",
+      "actual": "401",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:22.618517+00:00",
+      "elapsedMs": 140,
+      "responseProblem": {
+        "title": "Chưa xác thực",
+        "status": 401,
+        "detail": "Vui lòng đăng nhập lại."
+      }
+    },
+    {
+      "id": "KH-018",
+      "name": "Logout SYSTEM_ADMIN",
+      "group": "Auth",
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "role": "SYSTEM_ADMIN",
+      "expected": "204",
+      "actual": "204",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:22.768185+00:00",
+      "elapsedMs": 141
+    },
+    {
+      "id": "KH-019",
+      "name": "Revoked token denied SYSTEM_ADMIN",
+      "group": "Auth",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "role": "SYSTEM_ADMIN",
+      "expected": "401",
+      "actual": "401",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:22.900333+00:00",
+      "elapsedMs": 140,
+      "responseProblem": {
+        "title": "Chưa xác thực",
+        "status": 401,
+        "detail": "Vui lòng đăng nhập lại."
+      }
+    },
+    {
+      "id": "KH-020",
+      "name": "Logout OWNER",
+      "group": "Auth",
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "role": "OWNER",
+      "expected": "204",
+      "actual": "204",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:23.066348+00:00",
+      "elapsedMs": 157
+    },
+    {
+      "id": "KH-021",
+      "name": "Revoked token denied OWNER",
+      "group": "Auth",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "role": "OWNER",
+      "expected": "401",
+      "actual": "401",
+      "result": "PASS",
+      "checkedAtUtc": "2026-11-22T10:53:23.195501+00:00",
+      "elapsedMs": 125,
+      "responseProblem": {
+        "title": "Chưa xác thực",
+        "status": 401,
+        "detail": "Vui lòng đăng nhập lại."
+      }
+    }
+  ],
+  "fixtures": {
+    "webLoginHtmlSha256": "d0ed65d580ba23b6177cd3ffca7f3523baa9851e7c7858568fc116a11f2d431d",
+    "accounts": [
+      {
+        "username": "demo.branchadmin.01",
+        "role": "BRANCH_ADMIN",
+        "userId": 3
+      },
+      {
+        "username": "demo.systemadmin",
+        "role": "SYSTEM_ADMIN",
+        "userId": 2
+      },
+      {
+        "username": "demo.owner",
+        "role": "OWNER",
+        "userId": 1
+      }
+    ],
+    "runnerError": "RuntimeError: Not all four roles authenticated; dependent checks stopped"
+  }
+}

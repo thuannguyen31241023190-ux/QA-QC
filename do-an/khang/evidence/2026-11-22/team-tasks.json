@@ -1,0 +1,380 @@
+[
+  {
+    "id": "BT01",
+    "title": "Rà soát bản kế hoạch SQA đã chuẩn bị",
+    "detail": "Đối chiếu bản BranchFlow_SQAP_Nhom7_HoanThien.docx với đề Chủ đề 2; ghi nội dung cần xác minh hoặc cập nhật.",
+    "assignee": "Chưa phân công",
+    "due": "",
+    "status": "done",
+    "deps": [],
+    "version": 2,
+    "category": "exercise"
+  },
+  {
+    "id": "BT02",
+    "title": "Đối chiếu checklist và chỉ số SQA",
+    "detail": "Kiểm tra Contract Review Checklist, tối thiểu 10 tiêu chí SQA, 5 rủi ro và 3 chỉ số theo yêu cầu.",
+    "assignee": "Chưa phân công",
+    "due": "",
+    "status": "done",
+    "deps": [
+      "BT01"
+    ],
+    "version": 2,
+    "category": "exercise"
+  },
+  {
+    "id": "BT03",
+    "title": "Hoàn thiện bài kế hoạch SQA",
+    "detail": "Rà soát thông tin thực tế, cấu trúc và trình bày trước khi bàn giao bản kế hoạch.",
+    "assignee": "Chưa phân công",
+    "due": "",
+    "status": "done",
+    "deps": [
+      "BT01",
+      "BT02"
+    ],
+    "version": 2,
+    "category": "exercise"
+  },
+  {
+    "id": "BT04",
+    "title": "Chuẩn bị kế hoạch và phạm vi Walkthrough",
+    "detail": "Điều phối việc chuẩn bị Walkthrough luồng tạo đơn: phạm vi, vai trò, tài liệu, lịch và checklist.",
+    "assignee": "Nguyễn Đặng Hòa Thuận",
+    "due": "",
+    "status": "done",
+    "deps": [],
+    "version": 3,
+    "category": "exercise"
+  },
+  {
+    "id": "BT05",
+    "title": "Trình bày luồng tạo đơn trong phiên Walkthrough",
+    "detail": "Chuẩn bị và trình bày luồng tạo đơn dựa trên mã nguồn và tài liệu đã chọn.",
+    "assignee": "Nguyễn Phước Thuần",
+    "due": "",
+    "status": "todo",
+    "deps": [
+      "BT04"
+    ],
+    "version": 1,
+    "category": "exercise"
+  },
+  {
+    "id": "BT06",
+    "title": "Rà soát yêu cầu và mã luồng tạo đơn",
+    "detail": "Đối chiếu yêu cầu, xử lý và các tình huống; nêu vị trí mã cùng câu hỏi, chưa xác nhận khi thiếu minh chứng.",
+    "assignee": "Nguyễn Công Thành",
+    "due": "",
+    "status": "review",
+    "deps": [
+      "BT04"
+    ],
+    "version": 4,
+    "category": "exercise"
+  },
+  {
+    "id": "BT07",
+    "title": "Ghi biên bản và theo dõi vấn đề Walkthrough",
+    "detail": "Ghi vai trò, diễn biến, ý kiến và vấn đề trong phiên thực tế; theo dõi xử lý.",
+    "assignee": "Bá Thành Chí Khang",
+    "due": "",
+    "status": "todo",
+    "deps": [
+      "BT04"
+    ],
+    "version": 1,
+    "category": "exercise"
+  },
+  {
+    "id": "BT08",
+    "title": "Theo dõi cải tiến sau Walkthrough",
+    "detail": "Đối chiếu các phát hiện đã được nhóm xác nhận, theo dõi xử lý và đánh giá lại bằng chứng.",
+    "assignee": "Chưa phân công",
+    "due": "",
+    "status": "todo",
+    "deps": [
+      "BT05",
+      "BT06",
+      "BT07"
+    ],
+    "version": 1,
+    "category": "exercise"
+  },
+  {
+    "id": "BT09",
+    "title": "Hoàn thiện báo cáo Walkthrough",
+    "detail": "Cập nhật dự thảo theo biên bản phiên thật và kết quả cải tiến; không xem bản chuẩn bị là minh chứng phiên họp.",
+    "assignee": "Chưa phân công",
+    "due": "",
+    "status": "todo",
+    "deps": [
+      "BT07",
+      "BT08"
+    ],
+    "version": 1,
+    "category": "exercise"
+  },
+  {
+    "id": "T01",
+    "title": "Xác nhận phạm vi và đối tượng kiểm thử",
+    "detail": "Chọn các luồng BranchFlow có thể kiểm thử; ghi rõ giới hạn và môi trường.",
+    "assignee": "Nguyễn Đặng Hòa Thuận",
+    "due": "2026-11-20",
+    "status": "todo",
+    "deps": [],
+    "version": 1,
+    "category": "project"
+  },
+  {
+    "id": "T02",
+    "title": "Thu thập yêu cầu và tiêu chí chất lượng",
+    "detail": "Lập danh sách yêu cầu chức năng, phi chức năng và tiêu chí đánh giá có thể kiểm chứng.",
+    "assignee": "Nguyễn Phước Thuần",
+    "due": "2026-11-21",
+    "status": "todo",
+    "deps": [
+      "T01"
+    ],
+    "version": 1,
+    "category": "project"
+  },
+  {
+    "id": "T04",
+    "title": "Lập kế hoạch QA/QC",
+    "detail": "Xác định phạm vi, phương pháp, nguồn lực, lịch kiểm thử và tiêu chí vào/ra.",
+    "assignee": "Nguyễn Phước Thuần",
+    "due": "2026-11-24",
+    "status": "todo",
+    "deps": [
+      "T02"
+    ],
+    "version": 2,
+    "category": "project"
+  },
+  {
+    "id": "T05",
+    "title": "Thiết kế bộ test case",
+    "detail": "Thiết kế ca cho quyền, tạo đơn, kho nhập/xuất thủ công và doanh thu theo MVP hiện hành; ghi riêng chức năng hoãn.",
+    "assignee": "Nguyễn Công Thành",
+    "due": "2026-11-25",
+    "status": "todo",
+    "deps": [
+      "T02"
+    ],
+    "version": 2,
+    "category": "project"
+  },
+  {
+    "id": "T06",
+    "title": "Chuẩn bị môi trường và dữ liệu thử",
+    "detail": "Ghi phiên bản, môi trường, tài khoản thử và dữ liệu giả lập; không dùng dữ liệu thật.",
+    "assignee": "Bá Thành Chí Khang",
+    "due": "2026-11-25",
+    "status": "todo",
+    "deps": [
+      "T01"
+    ],
+    "version": 1,
+    "category": "project"
+  },
+  {
+    "id": "T07",
+    "title": "Thực hiện kiểm thử và ghi minh chứng",
+    "detail": "Thực hiện ca kiểm thử, ghi kết quả thực tế và lưu minh chứng.",
+    "assignee": "Nguyễn Công Thành",
+    "due": "2026-11-29",
+    "status": "todo",
+    "deps": [
+      "T05",
+      "T06"
+    ],
+    "version": 1,
+    "category": "project"
+  },
+  {
+    "id": "T08",
+    "title": "Lập và theo dõi Bug Report",
+    "detail": "Ghi bước tái hiện, mức độ nghiêm trọng, trạng thái và bằng chứng; kiểm thử lại khi có bản sửa.",
+    "assignee": "Bá Thành Chí Khang",
+    "due": "2026-11-30",
+    "status": "todo",
+    "deps": [
+      "T07"
+    ],
+    "version": 1,
+    "category": "project"
+  },
+  {
+    "id": "T09",
+    "title": "Đánh giá chất lượng",
+    "detail": "Tổng hợp kết quả, tỷ lệ và giới hạn đánh giá dựa trên dữ liệu kiểm thử thực tế.",
+    "assignee": "Nguyễn Phước Thuần",
+    "due": "2026-12-01",
+    "status": "todo",
+    "deps": [
+      "T07"
+    ],
+    "version": 2,
+    "category": "project"
+  },
+  {
+    "id": "T11",
+    "title": "Đề xuất cải tiến chất lượng",
+    "detail": "Ưu tiên giải pháp theo nguyên nhân, tác động, nguồn lực và kế hoạch thực hiện.",
+    "assignee": "Bá Thành Chí Khang",
+    "due": "2026-12-03",
+    "status": "todo",
+    "deps": [
+      "T08",
+      "T09"
+    ],
+    "version": 2,
+    "category": "project"
+  },
+  {
+    "id": "T03",
+    "title": "Viết Chương 1: Tổng quan",
+    "detail": "Giới thiệu hệ thống, bối cảnh, mục tiêu và phạm vi chất lượng.",
+    "assignee": "Nguyễn Đặng Hòa Thuận",
+    "due": "2026-12-04",
+    "status": "todo",
+    "deps": [
+      "T07",
+      "T08",
+      "T09",
+      "T11",
+      "T13"
+    ],
+    "version": 2,
+    "category": "project"
+  },
+  {
+    "id": "T10",
+    "title": "Viết Chương 4: Kiểm soát chất lượng và lỗi",
+    "detail": "Phân tích quá trình kiểm thử, phân loại và theo dõi lỗi, liên kết minh chứng.",
+    "assignee": "Nguyễn Công Thành",
+    "due": "2026-12-04",
+    "status": "todo",
+    "deps": [
+      "T08",
+      "T09",
+      "T11",
+      "T13"
+    ],
+    "version": 2,
+    "category": "project"
+  },
+  {
+    "id": "T13",
+    "title": "Tạo dashboard kết quả kiểm thử",
+    "detail": "Tổng hợp số liệu kiểm thử và lỗi từ dữ liệu thực tế; nêu rõ mẫu và thời điểm thống kê.",
+    "assignee": "Bá Thành Chí Khang",
+    "due": "2026-12-04",
+    "status": "todo",
+    "deps": [
+      "T07",
+      "T08"
+    ],
+    "version": 1,
+    "category": "project"
+  },
+  {
+    "id": "T16",
+    "title": "Viết Chương 2: Yêu cầu chất lượng và kế hoạch QA/QC",
+    "detail": "Tổng hợp yêu cầu và kế hoạch QA/QC đã thực hiện vào báo cáo.",
+    "assignee": "Nguyễn Phước Thuần",
+    "due": "2026-12-04",
+    "status": "todo",
+    "deps": [
+      "T04",
+      "T07",
+      "T08",
+      "T09",
+      "T11",
+      "T13"
+    ],
+    "version": 1,
+    "category": "project"
+  },
+  {
+    "id": "T17",
+    "title": "Viết Chương 3: Phân tích và đánh giá chất lượng",
+    "detail": "Trình bày kết quả và giới hạn đánh giá theo dữ liệu kiểm thử thực tế.",
+    "assignee": "Nguyễn Phước Thuần",
+    "due": "2026-12-04",
+    "status": "todo",
+    "deps": [
+      "T07",
+      "T08",
+      "T09",
+      "T11",
+      "T13"
+    ],
+    "version": 1,
+    "category": "project"
+  },
+  {
+    "id": "T18",
+    "title": "Viết Chương 5: Giải pháp cải tiến và kế hoạch triển khai",
+    "detail": "Trình bày các đề xuất đã được phân tích và thứ tự thực hiện.",
+    "assignee": "Bá Thành Chí Khang",
+    "due": "2026-12-04",
+    "status": "todo",
+    "deps": [
+      "T07",
+      "T08",
+      "T09",
+      "T11",
+      "T13"
+    ],
+    "version": 1,
+    "category": "project"
+  },
+  {
+    "id": "T12",
+    "title": "Tổng hợp báo cáo và phụ lục",
+    "detail": "Ghép 5 chương, kết luận, tài liệu tham khảo, bảng phân công và minh chứng theo mẫu UEH.",
+    "assignee": "Nguyễn Đặng Hòa Thuận",
+    "due": "2026-12-05",
+    "status": "todo",
+    "deps": [
+      "T03",
+      "T10",
+      "T16",
+      "T17",
+      "T18"
+    ],
+    "version": 2,
+    "category": "project"
+  },
+  {
+    "id": "T14",
+    "title": "Hoàn thiện slide và tập thuyết trình",
+    "detail": "Chuẩn bị 15–25 slide và rà soát mạch trình bày, phân vai thuyết trình.",
+    "assignee": "Nguyễn Công Thành",
+    "due": "2026-12-05",
+    "status": "todo",
+    "deps": [
+      "T12"
+    ],
+    "version": 3,
+    "category": "project"
+  },
+  {
+    "id": "T15",
+    "title": "Rà soát và nộp sản phẩm",
+    "detail": "Kiểm tra báo cáo 30–80 trang, slide, test case, bug report, dashboard và minh chứng trước khi nộp.",
+    "assignee": "Nguyễn Đặng Hòa Thuận",
+    "due": "2026-12-06",
+    "status": "todo",
+    "deps": [
+      "T12",
+      "T13",
+      "T14"
+    ],
+    "version": 1,
+    "category": "project"
+  }
+]
