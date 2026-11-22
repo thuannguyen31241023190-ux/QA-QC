@@ -151,5 +151,8 @@
     }
   },
   "dashboard": "https://drive.google.com/file/d/1KUIAY33NQTpMori8lkU9hFBVqdrOXRPF/view?usp=drivesdk",
-  "trackerSubmission": "NOT_SUBMITTED: signedIn=false"
+  "trackerSubmission": "NOT_SUBMITTED: signedIn=false",
+  "githubPush": "BLOCKED: connector integration denied write; local Git requires authentication",
+  "localCommit": "0646cc2",
+  "package": "https://drive.google.com/file/d/1e_V_aMvNItggsLnkfTzU6QmF5GDe5feW/view?usp=drivesdk"
 }

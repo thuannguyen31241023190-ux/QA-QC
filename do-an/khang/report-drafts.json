@@ -3,54 +3,66 @@
     "task_id": "T06",
     "author": "Bá Thành Chí Khang",
     "summary": "Đã xác minh bốn vai trò qua HTTP/API và form Web, lập cấu hình môi trường, danh mục tài khoản không lộ mật khẩu, dữ liệu thử, runner và hướng dẫn khôi phục. Tạo và hủy đúng đơn BF-DEMO-01-20261122-0001; không thay đổi catalog hoặc tồn kho. Còn chờ T01, xác nhận SHA deploy và restore drill.",
-    "github_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
+    "github_url": "",
     "drive_url": "https://docs.google.com/document/d/1VsD3QHkxGKPiEatZqhFzRpe2xfYYfOwE/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
     "suggested_status": "Đang làm hoặc Bị chặn; chưa Hoàn thành",
-    "submission": "NOT_SUBMITTED"
+    "submission": "NOT_SUBMITTED",
+    "github_pending_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
+    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ"
   },
   {
     "task_id": "T08",
     "author": "Bá Thành Chí Khang",
     "summary": "Đã lập Bug Report và sổ sự cố, giữ nhật ký KH-085 và retest RT-002 đúng 409. Chưa xác nhận bug nghiệp vụ trong mẫu. Bộ chính có 95/96 đạt lần đầu và 96/96 sau retest; 12 phép kiểm Web HTTP bổ sung đạt. Còn chờ nhật ký T07 chính thức và review; không coi timeout hoặc 429 là bug đã xác nhận.",
-    "github_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
+    "github_url": "",
     "drive_url": "https://docs.google.com/document/d/1UIeq7REuuvYg44msOBj2sLIjIOCGhFR_/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
     "suggested_status": "Đang làm hoặc Bị chặn; chưa Hoàn thành",
-    "submission": "NOT_SUBMITTED"
+    "submission": "NOT_SUBMITTED",
+    "github_pending_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
+    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ"
   },
   {
     "task_id": "T11",
     "author": "Bá Thành Chí Khang",
     "summary": "Đã lập bảy đề xuất có căn cứ, ưu tiên, người dự kiến và tiêu chí kiểm chứng. Phân biệt quan sát đọc mã với lỗi thực thi; chưa khẳng định hiệu quả đã đạt. Còn chờ T09 và nhóm chốt nguồn lực, ưu tiên.",
-    "github_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
+    "github_url": "",
     "drive_url": "https://docs.google.com/document/d/1A6aKDdvBa_0qwXQ9hY196iBgWAclV7Hi/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
     "suggested_status": "Đang làm hoặc Bị chặn; chưa Hoàn thành",
-    "submission": "NOT_SUBMITTED"
+    "submission": "NOT_SUBMITTED",
+    "github_pending_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
+    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ"
   },
   {
     "task_id": "T13",
     "author": "Bá Thành Chí Khang",
     "summary": "Đã tạo dashboard.html tự chứa có lọc, tìm kiếm và xuất CSV; có JSON/CSV nguồn và hướng dẫn tính. 108 phép kiểm kỹ thuật có kết quả cuối đạt; giữ riêng retest và lượt chuẩn bị, không đồng nhất 108 với bộ T05. Còn chờ tích hợp T07 chính thức và review.",
-    "github_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
+    "github_url": "",
     "drive_url": "https://docs.google.com/document/d/1V-7qCg-1s59l_UUpdz4ao26tEyAqGE90/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
     "suggested_status": "Đang làm hoặc Bị chặn; chưa Hoàn thành",
-    "submission": "NOT_SUBMITTED"
+    "submission": "NOT_SUBMITTED",
+    "github_pending_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
+    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ"
   },
   {
     "task_id": "T18",
     "author": "Bá Thành Chí Khang",
     "summary": "Đã soạn Chương 5 với căn cứ, giải pháp, thứ tự triển khai, trách nhiệm đề xuất, chỉ số, rollback và giới hạn. Chưa mô tả đề xuất là đã triển khai. Còn chờ T09, quyết định nguồn lực và đồng bộ báo cáo.",
-    "github_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
+    "github_url": "",
     "drive_url": "https://docs.google.com/document/d/1H8FDcH20nJHFUQVUifx-lWr-R-GITfeX/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
     "suggested_status": "Đang làm hoặc Bị chặn; chưa Hoàn thành",
-    "submission": "NOT_SUBMITTED"
+    "submission": "NOT_SUBMITTED",
+    "github_pending_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
+    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ"
   },
   {
     "task_id": "BT07",
     "author": "Bá Thành Chí Khang",
     "summary": "Đã chuẩn bị mẫu biên bản, sổ QS-01 đến QS-09 và quy trình theo dõi từ phần BT06 của Thành; giữ trạng thái quan sát độc lập. Chưa có phiên Walkthrough hoặc người tham dự thực tế. BT07 chưa hoàn thành; cần xác nhận lịch 08:00 ngày 17/12/2026 và tổ chức phiên.",
-    "github_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/bai-tap/walkthrough/khang",
+    "github_url": "",
     "drive_url": "https://docs.google.com/document/d/1mgeREelUrv67USHy2K8sVLLHAxFYotzb/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
     "suggested_status": "Đang làm hoặc Bị chặn; chưa Hoàn thành",
-    "submission": "NOT_SUBMITTED"
+    "submission": "NOT_SUBMITTED",
+    "github_pending_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/bai-tap/walkthrough/khang",
+    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ"
   }
 ]
