@@ -8,4 +8,4 @@ P06,T11 T18,Đối chiếu đánh giá T09 và chốt ưu tiên nguồn lực,Th
 P07,T13,Nhập xuất kho hợp lệ và chặn xuất vượt tồn trên fixture riêng,Thành phối hợp Khang,Chưa thực hiện,Chỉ đọc tồn kho và xác minh bán hàng không trừ kho
 P08,BT07,Xác nhận lịch nền tảng phiên bản và họp Walkthrough thật,Thuận cùng nhóm,Chưa thực hiện,Lịch dự kiến 08 giờ 17/12/2026; chưa có biên bản hoặc tham dự thực tế
 P09,BT07,Chốt quyết định người xử lý và hạn cho QS01 đến QS09,Cả nhóm trong phiên,Chờ phiên,Quan sát của Thành chưa phải kết luận tập thể
-P10,T06 T08 T11 T13 T18 BT07,Gửi báo cáo và chuyển trạng thái trên trang quản lý,Khang,Đã bàn giao trên Jira,Đã xác minh năm bình luận có liên kết Drive và năm task In Progress ngày 29/11; chưa hoàn tất toàn bộ nghiệp vụ phụ thuộc
+P10,T06 T08 T11 T13 T18 BT07,Gửi báo cáo và chuyển trạng thái trên trang quản lý,Khang,Đã bàn giao Jira và webtask,Năm báo cáo Jira và năm báo cáo webtask; BT07 có báo cáo chuẩn bị; giữ Đang làm. Chưa có review hoặc task Done.

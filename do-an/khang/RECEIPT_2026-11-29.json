@@ -1,0 +1,43 @@
+{
+  "verifiedAt": "2026-11-29T16:14:00+07:00",
+  "jira": {
+    "issues": [
+      "KAN-5",
+      "KAN-7",
+      "KAN-9",
+      "KAN-12",
+      "KAN-15"
+    ],
+    "commentsSubmittedAndReadBack": 5,
+    "status": "In Progress"
+  },
+  "webtask": {
+    "url": "https://branchflow-sqa-qc-team.niftyzinnia3.chatgpt.site/",
+    "projectReportsSubmittedAndReadBack": 5,
+    "walkthroughReportSubmittedAndReadBack": 1,
+    "ownProjectTasks": "5 Đang làm",
+    "walkthrough": "BT07 Đang làm; preparation only",
+    "jiraReference": "URL placed in report body; form has no separate Jira field",
+    "review": "No group approval or Done claimed"
+  },
+  "github": {
+    "commit": "78eb0c2f3cfa6ba53ca6590fb3adb34037a38b6c",
+    "index": "https://github.com/thuannguyen31241023190-ux/QA-QC/blob/ba-thanh-chi-khang/do-an/khang/BAN_GIAO_2026-11-29.md",
+    "scope": "Index only published using browser editor; full artifacts in Drive ZIP",
+    "remaining": "Individual local files/commits not pushed; Git authentication missing and Chrome file URL upload disabled"
+  },
+  "archive": {
+    "drive": "https://drive.google.com/file/d/1e_V_aMvNItggsLnkfTzU6QmF5GDe5feW/view",
+    "file": "BranchFlow_Khang_SQAQC_2026-11-29.zip",
+    "bytes": 454997,
+    "sha256": "5892dfacef3230dda63647ae4e07c2b282c3f5fd9ca8e09d13ad916c3e82727b",
+    "note": "Frozen package before browser publication; this receipt records later webtask/GitHub actions"
+  },
+  "remaining": [
+    "Azure binary SHA / shared DB configuration and restore drill / inactive-item and warehouse fixtures",
+    "T07 test execution from Thành",
+    "T09 assessment from Thuần",
+    "Group review and any fix retest",
+    "Actual Walkthrough meeting and minutes"
+  ]
+}

@@ -78,3 +78,8 @@ Gói BranchFlow_Khang_SQAQC_2026-11-29.zip chứa toàn bộ DOCX, Markdown, mã
 | T18 | https://qaqcg7.atlassian.net/browse/KAN-15 | https://drive.google.com/file/d/1H8FDcH20nJHFUQVUifx-lWr-R-GITfeX/view |
 
 Còn thiếu: xác nhận SHA Azure/DB/fixture/khôi phục; T07 của Thành; T09 của Thuần; review và retest khi có bản sửa; phiên Walkthrough thật. Không dùng build_handoff.py để ghi đè bản 29/11: script đó ghi nhận lần sinh hồ sơ ban đầu 22/11. Git CLI chưa đăng nhập; bản ZIP được chuẩn bị để lưu qua giao diện GitHub trên đúng nhánh riêng, không tuyên bố các commit local đã được push.
+
+
+## Biên nhận cuối 29/11/2026
+
+Đã gửi và đọc lại năm báo cáo đồ án trên webtask cùng báo cáo BT07, đồng bộ Đang làm. Jira có năm bình luận và In Progress. Chỉ mục GitHub đã commit 78eb0c2; file/commit local chưa push. Xem RECEIPT_2026-11-29.json. ZIP 454997 byte giữ nguyên để bảo toàn SHA đã công bố, phản ánh thời điểm trước các thao tác web cuối; biên nhận này ghi các thao tác sau đó.
