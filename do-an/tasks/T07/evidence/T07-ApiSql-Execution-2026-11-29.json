@@ -1,0 +1,382 @@
+﻿[
+    {
+        "TestCaseId":  "TC-AUTH-02",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:25+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "WrongPw=401, Unknown=401, Empty=400; no password echo",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-AUTH-02"
+    },
+    {
+        "TestCaseId":  "TC-AUTH-03",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:25+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "demo.employee.locked (IsActive=0) login returned HTTP 401",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-AUTH-03"
+    },
+    {
+        "TestCaseId":  "TC-AUTH-04",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:26+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Logout HTTP=204; refresh with revoked token HTTP=401",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-AUTH-04"
+    },
+    {
+        "TestCaseId":  "TC-AUTH-01",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:30+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "4 roles login \u0026 /me: demo.owner=200/OWNER; demo.systemadmin=200/SYSTEM_ADMIN; demo.branchadmin.01=200/BRANCH_ADMIN; demo.employee.a=200/EMPLOYEE",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-AUTH-01"
+    },
+    {
+        "TestCaseId":  "TC-AUTH-05",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:31+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "SQL PasswordHash non-plaintext count=1; /auth/me \u0026 /management/users contain no passwordHash",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-AUTH-05"
+    },
+    {
+        "TestCaseId":  "TC-RBAC-01",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:31+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Owner read branches=200(3), empDir=200, rev=200; denied writes: order=403, branch=403, stock=403",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-RBAC-01"
+    },
+    {
+        "TestCaseId":  "TC-RBAC-02",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:31+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Employee A on BF-DEMO-02: menu=403, createOrder=403, stock=403",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-RBAC-02"
+    },
+    {
+        "TestCaseId":  "TC-RBAC-03",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:32+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "BranchAdmin01 sees 1 branch (id=1); denied B2 stock=403, B2 rev=403, createBranch=403",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-RBAC-03"
+    },
+    {
+        "TestCaseId":  "TC-RBAC-04",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:32+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "POST /api/orders denied: OWNER=403, SYSTEM_ADMIN=403, BRANCH_ADMIN=403",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-RBAC-04"
+    },
+    {
+        "TestCaseId":  "TC-RBAC-05",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:32+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Unauthenticated calls: /me=401, /branches=401, /order-menu=401, /orders=401, /stock=401",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-RBAC-05"
+    },
+    {
+        "TestCaseId":  "TC-RBAC-06",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:32+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "SystemAdmin accessible branches=3 (HTTP 200), products HTTP=200 (17 items)",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-RBAC-06"
+    },
+    {
+        "TestCaseId":  "TC-MENU-04",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:32+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "GET /api/order-menu?branchId=1 HTTP=200, categories=3, toppings=5, noteGroups=5, sample ProductSizeId=1 price=29000.00",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-MENU-04"
+    },
+    {
+        "TestCaseId":  "TC-MENU-05",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:32+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "BranchAdmin master catalog writes denied: POST products=403, POST toppings=403",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-MENU-05"
+    },
+    {
+        "TestCaseId":  "TC-MENU-01",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:32+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Created temp product id=23 (sizeId=36, price=25000) HTTP=200 and topping id=11 (price=6000) HTTP=200",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-MENU-01"
+    },
+    {
+        "TestCaseId":  "TC-MENU-03",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:33+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Enabled at B1\u0026B2 then toggled off prod 23 at B1 (HTTP 200): B1 menu count=0, B2 menu count=1",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-MENU-03"
+    },
+    {
+        "TestCaseId":  "TC-ORD-06",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:33+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "POST /api/orders with branch-disabled ProductSizeId=36 returned HTTP 400",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ORD-06"
+    },
+    {
+        "TestCaseId":  "TC-MENU-02",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:33+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Deactivated prod 23 globally (HTTP 200): B2 menu count=0 (temp topping 11 deactivated HTTP=200)",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-MENU-02"
+    },
+    {
+        "TestCaseId":  "TC-ORD-02",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:33+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "OrderA id=1045 code=BF-DEMO-01-20261129-0001 HTTP=201 total=51000.00 (exp=51000.00) date=2026-11-29; OrderB(empty opts) id=1046 HTTP=201 total=29000.00",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ORD-02"
+    },
+    {
+        "TestCaseId":  "TC-ORD-10",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:33+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Branch 1 stock balances unchanged before/after 2 created orders (items=3, exact match=True)",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ORD-10"
+    },
+    {
+        "TestCaseId":  "TC-ORD-03",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:34+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Rejected 400: emptyItems=400, badSize=400, qty0=400, qtyNeg=400",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ORD-03"
+    },
+    {
+        "TestCaseId":  "TC-ORD-04",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:34+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Topping qty=3 HTTP=201 total=53000.00 (exp=53000.00, cancelled after test); qty=4 HTTP=400; dupTopping HTTP=400",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ORD-04"
+    },
+    {
+        "TestCaseId":  "TC-ORD-05",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:34+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Qty=1000 HTTP=400; client-injected price/totalAmount JSON HTTP=400",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ORD-05"
+    },
+    {
+        "TestCaseId":  "TC-ORD-07",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:34+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "2 notes same group HTTP=400; invalid NoteOptionId=999999 HTTP=400",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ORD-07"
+    },
+    {
+        "TestCaseId":  "TC-ORD-08",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:34+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Own /mine HTTP=200 contains id=1045, own detail=200; EmployeeB access to EmployeeA order HTTP=404",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ORD-08"
+    },
+    {
+        "TestCaseId":  "TC-ADJ-01",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:34+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "POST /report HTTP=200, status=COMPLETED, hasPendingReport=True, revenue unchanged (51000 -\u003e 51000)",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ADJ-01"
+    },
+    {
+        "TestCaseId":  "TC-ADJ-02",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:34+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Duplicate pending report HTTP=409, empty reason HTTP=400, cancelled order report HTTP=409",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ADJ-02"
+    },
+    {
+        "TestCaseId":  "TC-ADJ-03",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:34+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "PUT adjust HTTP=200, total=102000.00 (exp=102000.00), hasPending=False, historyCount=1, rev=102000",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ADJ-03"
+    },
+    {
+        "TestCaseId":  "TC-ADJ-04",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:34+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "POST /cancel HTTP=200, status=CANCELLED, employeeView=CANCELLED, revenue restored (0 == 0)",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ADJ-04"
+    },
+    {
+        "TestCaseId":  "TC-ADJ-05",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:38+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Empty reason HTTP=400; re-cancel CANCELLED order HTTP=409; BranchAdmin02 cancel B1 order HTTP=403",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ADJ-05"
+    },
+    {
+        "TestCaseId":  "TC-REV-01",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:38+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Owner revenue all HTTP=200 rows=0; B1 COMPLETED total=0 (CANCELLED excluded)",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-REV-01"
+    },
+    {
+        "TestCaseId":  "TC-REV-02",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:38+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "BranchAdmin01 B1 rev=0 matches Owner (0); B2 rev denied HTTP=403",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-REV-02"
+    },
+    {
+        "TestCaseId":  "TC-REV-03",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:38+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Revenue E2E lifecycle: base=0 -\u003e create(+51000.00)=51000 -\u003e report=51000 -\u003e adjust(2x)=102000 -\u003e cancel=0",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-REV-03"
+    },
+    {
+        "TestCaseId":  "TC-STK-02",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:38+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Manual IN +2 on ingredient=2: HTTP=200, qty 7.000 -\u003e 9.000, historyRows=9",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-STK-02"
+    },
+    {
+        "TestCaseId":  "TC-STK-03",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:38+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "OUT qty=0 HTTP=400, qty=-1 HTTP=400, qty=10.000 HTTP=400; balance unchanged (9.000)",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-STK-03"
+    },
+    {
+        "TestCaseId":  "TC-STK-04",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:39+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "Owner read=200/write=403; BA01 write B2=403; EmployeeA canIssue=False/write=403",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-STK-04"
+    },
+    {
+        "TestCaseId":  "TC-STK-05",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:39+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "OUT exact 9.000 -\u003e qty=0.000 (HTTP 200); subsequent OUT 1 blocked HTTP=400; restored Q0=7.000",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-STK-05"
+    },
+    {
+        "TestCaseId":  "TC-ORG-02",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:39+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "BranchAdmin01 updated \u0026 restored demo.employee.a profile (HTTP 200/200); second active branch assignment for Employee A blocked HTTP=409",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ORG-02"
+    },
+    {
+        "TestCaseId":  "TC-ORG-01",
+        "RunId":  "RUN-T07-LOCAL-20261129",
+        "TimestampVN":  "2026-11-29T22:19:39+07:00",
+        "CommitSha":  "a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76",
+        "Environment":  "Local Windows/.NET 10 Release + SQL Server BranchFlow_Test",
+        "Status":  "Pass",
+        "Actual":  "SystemAdmin created sqa.ba.221932 id=15 (HTTP 200), login active=200, deactivated (HTTP 200), login after deactivate=401",
+        "Evidence":  "T07-ApiSql-Execution-2026-11-29.json#TC-ORG-01"
+    }
+]

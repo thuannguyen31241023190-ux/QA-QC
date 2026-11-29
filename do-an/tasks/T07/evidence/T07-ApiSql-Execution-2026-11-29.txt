@@ -1,0 +1,44 @@
+﻿# T07 Local API + SQL Verification Log
+# RunId: RUN-T07-LOCAL-20261129
+# Commit: a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76
+# Environment: Local Windows/.NET 10 Release + SQL Server BranchFlow_Test
+# ExecutedVN: 2026-11-29 22:19:39+07:00
+
+[Pass] TC-AUTH-02 | 2026-11-29T22:19:25+07:00 | WrongPw=401, Unknown=401, Empty=400; no password echo
+[Pass] TC-AUTH-03 | 2026-11-29T22:19:25+07:00 | demo.employee.locked (IsActive=0) login returned HTTP 401
+[Pass] TC-AUTH-04 | 2026-11-29T22:19:26+07:00 | Logout HTTP=204; refresh with revoked token HTTP=401
+[Pass] TC-AUTH-01 | 2026-11-29T22:19:30+07:00 | 4 roles login & /me: demo.owner=200/OWNER; demo.systemadmin=200/SYSTEM_ADMIN; demo.branchadmin.01=200/BRANCH_ADMIN; demo.employee.a=200/EMPLOYEE
+[Pass] TC-AUTH-05 | 2026-11-29T22:19:31+07:00 | SQL PasswordHash non-plaintext count=1; /auth/me & /management/users contain no passwordHash
+[Pass] TC-RBAC-01 | 2026-11-29T22:19:31+07:00 | Owner read branches=200(3), empDir=200, rev=200; denied writes: order=403, branch=403, stock=403
+[Pass] TC-RBAC-02 | 2026-11-29T22:19:31+07:00 | Employee A on BF-DEMO-02: menu=403, createOrder=403, stock=403
+[Pass] TC-RBAC-03 | 2026-11-29T22:19:32+07:00 | BranchAdmin01 sees 1 branch (id=1); denied B2 stock=403, B2 rev=403, createBranch=403
+[Pass] TC-RBAC-04 | 2026-11-29T22:19:32+07:00 | POST /api/orders denied: OWNER=403, SYSTEM_ADMIN=403, BRANCH_ADMIN=403
+[Pass] TC-RBAC-05 | 2026-11-29T22:19:32+07:00 | Unauthenticated calls: /me=401, /branches=401, /order-menu=401, /orders=401, /stock=401
+[Pass] TC-RBAC-06 | 2026-11-29T22:19:32+07:00 | SystemAdmin accessible branches=3 (HTTP 200), products HTTP=200 (17 items)
+[Pass] TC-MENU-04 | 2026-11-29T22:19:32+07:00 | GET /api/order-menu?branchId=1 HTTP=200, categories=3, toppings=5, noteGroups=5, sample ProductSizeId=1 price=29000.00
+[Pass] TC-MENU-05 | 2026-11-29T22:19:32+07:00 | BranchAdmin master catalog writes denied: POST products=403, POST toppings=403
+[Pass] TC-MENU-01 | 2026-11-29T22:19:32+07:00 | Created temp product id=23 (sizeId=36, price=25000) HTTP=200 and topping id=11 (price=6000) HTTP=200
+[Pass] TC-MENU-03 | 2026-11-29T22:19:33+07:00 | Enabled at B1&B2 then toggled off prod 23 at B1 (HTTP 200): B1 menu count=0, B2 menu count=1
+[Pass] TC-ORD-06 | 2026-11-29T22:19:33+07:00 | POST /api/orders with branch-disabled ProductSizeId=36 returned HTTP 400
+[Pass] TC-MENU-02 | 2026-11-29T22:19:33+07:00 | Deactivated prod 23 globally (HTTP 200): B2 menu count=0 (temp topping 11 deactivated HTTP=200)
+[Pass] TC-ORD-02 | 2026-11-29T22:19:33+07:00 | OrderA id=1045 code=BF-DEMO-01-20261129-0001 HTTP=201 total=51000.00 (exp=51000.00) date=2026-11-29; OrderB(empty opts) id=1046 HTTP=201 total=29000.00
+[Pass] TC-ORD-10 | 2026-11-29T22:19:33+07:00 | Branch 1 stock balances unchanged before/after 2 created orders (items=3, exact match=True)
+[Pass] TC-ORD-03 | 2026-11-29T22:19:34+07:00 | Rejected 400: emptyItems=400, badSize=400, qty0=400, qtyNeg=400
+[Pass] TC-ORD-04 | 2026-11-29T22:19:34+07:00 | Topping qty=3 HTTP=201 total=53000.00 (exp=53000.00, cancelled after test); qty=4 HTTP=400; dupTopping HTTP=400
+[Pass] TC-ORD-05 | 2026-11-29T22:19:34+07:00 | Qty=1000 HTTP=400; client-injected price/totalAmount JSON HTTP=400
+[Pass] TC-ORD-07 | 2026-11-29T22:19:34+07:00 | 2 notes same group HTTP=400; invalid NoteOptionId=999999 HTTP=400
+[Pass] TC-ORD-08 | 2026-11-29T22:19:34+07:00 | Own /mine HTTP=200 contains id=1045, own detail=200; EmployeeB access to EmployeeA order HTTP=404
+[Pass] TC-ADJ-01 | 2026-11-29T22:19:34+07:00 | POST /report HTTP=200, status=COMPLETED, hasPendingReport=True, revenue unchanged (51000 -> 51000)
+[Pass] TC-ADJ-02 | 2026-11-29T22:19:34+07:00 | Duplicate pending report HTTP=409, empty reason HTTP=400, cancelled order report HTTP=409
+[Pass] TC-ADJ-03 | 2026-11-29T22:19:34+07:00 | PUT adjust HTTP=200, total=102000.00 (exp=102000.00), hasPending=False, historyCount=1, rev=102000
+[Pass] TC-ADJ-04 | 2026-11-29T22:19:34+07:00 | POST /cancel HTTP=200, status=CANCELLED, employeeView=CANCELLED, revenue restored (0 == 0)
+[Pass] TC-ADJ-05 | 2026-11-29T22:19:38+07:00 | Empty reason HTTP=400; re-cancel CANCELLED order HTTP=409; BranchAdmin02 cancel B1 order HTTP=403
+[Pass] TC-REV-01 | 2026-11-29T22:19:38+07:00 | Owner revenue all HTTP=200 rows=0; B1 COMPLETED total=0 (CANCELLED excluded)
+[Pass] TC-REV-02 | 2026-11-29T22:19:38+07:00 | BranchAdmin01 B1 rev=0 matches Owner (0); B2 rev denied HTTP=403
+[Pass] TC-REV-03 | 2026-11-29T22:19:38+07:00 | Revenue E2E lifecycle: base=0 -> create(+51000.00)=51000 -> report=51000 -> adjust(2x)=102000 -> cancel=0
+[Pass] TC-STK-02 | 2026-11-29T22:19:38+07:00 | Manual IN +2 on ingredient=2: HTTP=200, qty 7.000 -> 9.000, historyRows=9
+[Pass] TC-STK-03 | 2026-11-29T22:19:38+07:00 | OUT qty=0 HTTP=400, qty=-1 HTTP=400, qty=10.000 HTTP=400; balance unchanged (9.000)
+[Pass] TC-STK-04 | 2026-11-29T22:19:39+07:00 | Owner read=200/write=403; BA01 write B2=403; EmployeeA canIssue=False/write=403
+[Pass] TC-STK-05 | 2026-11-29T22:19:39+07:00 | OUT exact 9.000 -> qty=0.000 (HTTP 200); subsequent OUT 1 blocked HTTP=400; restored Q0=7.000
+[Pass] TC-ORG-02 | 2026-11-29T22:19:39+07:00 | BranchAdmin01 updated & restored demo.employee.a profile (HTTP 200/200); second active branch assignment for Employee A blocked HTTP=409
+[Pass] TC-ORG-01 | 2026-11-29T22:19:39+07:00 | SystemAdmin created sqa.ba.221932 id=15 (HTTP 200), login active=200, deactivated (HTTP 200), login after deactivate=401
