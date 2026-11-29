@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-22",
+  "date": "2026-11-29",
   "githubBranch": "ba-thanh-chi-khang",
   "driveFolder": "https://drive.google.com/drive/folders/1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
   "documents": [
@@ -33,7 +33,7 @@
       "file_name": "T06_MoiTruong_DuLieuThu_Khang.docx",
       "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
       "url": "https://docs.google.com/document/d/1VsD3QHkxGKPiEatZqhFzRpe2xfYYfOwE/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
-      "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
+      "parent_id": "1QydsmY-9pytXX09x9FRdGzoQ_2Z_boJS",
       "structuredContent": {
         "accepted_input": "file_uri",
         "success": true,
@@ -42,7 +42,7 @@
         "file_name": "T06_MoiTruong_DuLieuThu_Khang.docx",
         "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
         "url": "https://docs.google.com/document/d/1VsD3QHkxGKPiEatZqhFzRpe2xfYYfOwE/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
-        "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5"
+        "parent_id": "1QydsmY-9pytXX09x9FRdGzoQ_2Z_boJS"
       }
     },
     {
@@ -54,7 +54,7 @@
       "file_name": "T08_BugReport_Khang.docx",
       "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
       "url": "https://docs.google.com/document/d/1UIeq7REuuvYg44msOBj2sLIjIOCGhFR_/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
-      "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
+      "parent_id": "1A0I4PcPyMMqzZaJK0up-TC8TatywqXbB",
       "structuredContent": {
         "accepted_input": "file_uri",
         "success": true,
@@ -63,7 +63,7 @@
         "file_name": "T08_BugReport_Khang.docx",
         "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
         "url": "https://docs.google.com/document/d/1UIeq7REuuvYg44msOBj2sLIjIOCGhFR_/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
-        "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5"
+        "parent_id": "1A0I4PcPyMMqzZaJK0up-TC8TatywqXbB"
       }
     },
     {
@@ -75,7 +75,7 @@
       "file_name": "T11_DeXuatCaiTien_Khang.docx",
       "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
       "url": "https://docs.google.com/document/d/1A6aKDdvBa_0qwXQ9hY196iBgWAclV7Hi/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
-      "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
+      "parent_id": "1E19K-SE-4pAYnsrMitsNZFbSwqonYF36",
       "structuredContent": {
         "accepted_input": "file_uri",
         "success": true,
@@ -84,7 +84,7 @@
         "file_name": "T11_DeXuatCaiTien_Khang.docx",
         "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
         "url": "https://docs.google.com/document/d/1A6aKDdvBa_0qwXQ9hY196iBgWAclV7Hi/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
-        "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5"
+        "parent_id": "1E19K-SE-4pAYnsrMitsNZFbSwqonYF36"
       }
     },
     {
@@ -96,7 +96,7 @@
       "file_name": "T13_HuongDanDashboard_Khang.docx",
       "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
       "url": "https://docs.google.com/document/d/1V-7qCg-1s59l_UUpdz4ao26tEyAqGE90/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
-      "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
+      "parent_id": "1aHHKRkbaqjn5EebbXgqyfiSKWIgc_87X",
       "structuredContent": {
         "accepted_input": "file_uri",
         "success": true,
@@ -105,7 +105,7 @@
         "file_name": "T13_HuongDanDashboard_Khang.docx",
         "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
         "url": "https://docs.google.com/document/d/1V-7qCg-1s59l_UUpdz4ao26tEyAqGE90/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
-        "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5"
+        "parent_id": "1aHHKRkbaqjn5EebbXgqyfiSKWIgc_87X"
       }
     },
     {
@@ -117,7 +117,7 @@
       "file_name": "T18_Chuong5_Khang.docx",
       "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
       "url": "https://docs.google.com/document/d/1H8FDcH20nJHFUQVUifx-lWr-R-GITfeX/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
-      "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5",
+      "parent_id": "1_-fE9X_HaQSX2P_yWMxUwgvDVLRBPnvi",
       "structuredContent": {
         "accepted_input": "file_uri",
         "success": true,
@@ -126,7 +126,7 @@
         "file_name": "T18_Chuong5_Khang.docx",
         "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
         "url": "https://docs.google.com/document/d/1H8FDcH20nJHFUQVUifx-lWr-R-GITfeX/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
-        "parent_id": "1nQFXTMqvL5Nx_tUVT6WOxQWSIUc3FFm5"
+        "parent_id": "1_-fE9X_HaQSX2P_yWMxUwgvDVLRBPnvi"
       }
     }
   ],
@@ -151,8 +151,196 @@
     }
   },
   "dashboard": "https://drive.google.com/file/d/1KUIAY33NQTpMori8lkU9hFBVqdrOXRPF/view?usp=drivesdk",
-  "trackerSubmission": "NOT_SUBMITTED: signedIn=false",
-  "githubPush": "BLOCKED: connector integration denied write; local Git requires authentication",
+  "trackerSubmission": "JIRA_SUBMITTED: five progress comments read back and five tasks verified In Progress on 2026-11-29; legacy website form not submitted",
+  "githubPush": "BLOCKED: local Git authentication missing (29/11)",
   "localCommit": "0646cc2",
-  "package": "https://drive.google.com/file/d/1e_V_aMvNItggsLnkfTzU6QmF5GDe5feW/view?usp=drivesdk"
+  "package": "https://drive.google.com/file/d/1e_V_aMvNItggsLnkfTzU6QmF5GDe5feW/view?usp=drivesdk",
+  "jiraTasks": [
+    {
+      "task": "T06",
+      "jira": "https://qaqcg7.atlassian.net/browse/KAN-5",
+      "status": "In Progress",
+      "handoffCommentVerified": true,
+      "document": "https://drive.google.com/file/d/1VsD3QHkxGKPiEatZqhFzRpe2xfYYfOwE/view",
+      "driveFolder": "https://drive.google.com/drive/folders/1QydsmY-9pytXX09x9FRdGzoQ_2Z_boJS",
+      "file": "T06_MoiTruong_DuLieuThu_Khang.docx"
+    },
+    {
+      "task": "T08",
+      "jira": "https://qaqcg7.atlassian.net/browse/KAN-7",
+      "status": "In Progress",
+      "handoffCommentVerified": true,
+      "document": "https://drive.google.com/file/d/1UIeq7REuuvYg44msOBj2sLIjIOCGhFR_/view",
+      "driveFolder": "https://drive.google.com/drive/folders/1A0I4PcPyMMqzZaJK0up-TC8TatywqXbB",
+      "file": "T08_BugReport_Khang.docx"
+    },
+    {
+      "task": "T11",
+      "jira": "https://qaqcg7.atlassian.net/browse/KAN-9",
+      "status": "In Progress",
+      "handoffCommentVerified": true,
+      "document": "https://drive.google.com/file/d/1A6aKDdvBa_0qwXQ9hY196iBgWAclV7Hi/view",
+      "driveFolder": "https://drive.google.com/drive/folders/1E19K-SE-4pAYnsrMitsNZFbSwqonYF36",
+      "file": "T11_DeXuatCaiTien_Khang.docx"
+    },
+    {
+      "task": "T13",
+      "jira": "https://qaqcg7.atlassian.net/browse/KAN-12",
+      "status": "In Progress",
+      "handoffCommentVerified": true,
+      "document": "https://drive.google.com/file/d/1V-7qCg-1s59l_UUpdz4ao26tEyAqGE90/view",
+      "driveFolder": "https://drive.google.com/drive/folders/1aHHKRkbaqjn5EebbXgqyfiSKWIgc_87X",
+      "file": "T13_HuongDanDashboard_Khang.docx"
+    },
+    {
+      "task": "T18",
+      "jira": "https://qaqcg7.atlassian.net/browse/KAN-15",
+      "status": "In Progress",
+      "handoffCommentVerified": true,
+      "document": "https://drive.google.com/file/d/1H8FDcH20nJHFUQVUifx-lWr-R-GITfeX/view",
+      "driveFolder": "https://drive.google.com/drive/folders/1_-fE9X_HaQSX2P_yWMxUwgvDVLRBPnvi",
+      "file": "T18_Chuong5_Khang.docx"
+    }
+  ],
+  "supportFiles": [
+    {
+      "file": "test-data.json",
+      "result": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1H007xiu8kR1XpNGFpebvfqGan33y_TDR",
+        "title": "test-data.json",
+        "file_name": "test-data.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1H007xiu8kR1XpNGFpebvfqGan33y_TDR/view?usp=drivesdk",
+        "parent_id": "1QydsmY-9pytXX09x9FRdGzoQ_2Z_boJS",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1H007xiu8kR1XpNGFpebvfqGan33y_TDR",
+          "title": "test-data.json",
+          "file_name": "test-data.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/1H007xiu8kR1XpNGFpebvfqGan33y_TDR/view?usp=drivesdk",
+          "parent_id": "1QydsmY-9pytXX09x9FRdGzoQ_2Z_boJS"
+        }
+      }
+    },
+    {
+      "file": "evidence/2026-11-22/results.json",
+      "result": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1ZVUa_Scz-Q7GmZyQrW8_rTOEaQlpiLJU",
+        "title": "results.json",
+        "file_name": "results.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1ZVUa_Scz-Q7GmZyQrW8_rTOEaQlpiLJU/view?usp=drivesdk",
+        "parent_id": "1QydsmY-9pytXX09x9FRdGzoQ_2Z_boJS",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1ZVUa_Scz-Q7GmZyQrW8_rTOEaQlpiLJU",
+          "title": "results.json",
+          "file_name": "results.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/1ZVUa_Scz-Q7GmZyQrW8_rTOEaQlpiLJU/view?usp=drivesdk",
+          "parent_id": "1QydsmY-9pytXX09x9FRdGzoQ_2Z_boJS"
+        }
+      }
+    },
+    {
+      "file": "bug-and-incident-register.csv",
+      "result": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1OuqKttrDeTBmaIcqkhftTlQfGJ_BeNcS",
+        "title": "bug-and-incident-register.csv",
+        "file_name": "bug-and-incident-register.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1OuqKttrDeTBmaIcqkhftTlQfGJ_BeNcS/view?usp=drivesdk",
+        "parent_id": "1A0I4PcPyMMqzZaJK0up-TC8TatywqXbB",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1OuqKttrDeTBmaIcqkhftTlQfGJ_BeNcS",
+          "title": "bug-and-incident-register.csv",
+          "file_name": "bug-and-incident-register.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1OuqKttrDeTBmaIcqkhftTlQfGJ_BeNcS/view?usp=drivesdk",
+          "parent_id": "1A0I4PcPyMMqzZaJK0up-TC8TatywqXbB"
+        }
+      }
+    },
+    {
+      "file": "evidence/2026-11-22/retest-and-web.json",
+      "result": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "16622T54o0JCKfB5_OjZJKWbZ_lwHubT0",
+        "title": "retest-and-web.json",
+        "file_name": "retest-and-web.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/16622T54o0JCKfB5_OjZJKWbZ_lwHubT0/view?usp=drivesdk",
+        "parent_id": "1A0I4PcPyMMqzZaJK0up-TC8TatywqXbB",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "16622T54o0JCKfB5_OjZJKWbZ_lwHubT0",
+          "title": "retest-and-web.json",
+          "file_name": "retest-and-web.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/16622T54o0JCKfB5_OjZJKWbZ_lwHubT0/view?usp=drivesdk",
+          "parent_id": "1A0I4PcPyMMqzZaJK0up-TC8TatywqXbB"
+        }
+      }
+    },
+    {
+      "file": "evidence/2026-11-22/effective-results.csv",
+      "result": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1EWKM7M68Hl-BfIs2LFEOsqeJTm_HBMb9",
+        "title": "effective-results.csv",
+        "file_name": "effective-results.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1EWKM7M68Hl-BfIs2LFEOsqeJTm_HBMb9/view?usp=drivesdk",
+        "parent_id": "1aHHKRkbaqjn5EebbXgqyfiSKWIgc_87X",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1EWKM7M68Hl-BfIs2LFEOsqeJTm_HBMb9",
+          "title": "effective-results.csv",
+          "file_name": "effective-results.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1EWKM7M68Hl-BfIs2LFEOsqeJTm_HBMb9/view?usp=drivesdk",
+          "parent_id": "1aHHKRkbaqjn5EebbXgqyfiSKWIgc_87X"
+        }
+      }
+    },
+    {
+      "file": "evidence/2026-11-22/dashboard-data.json",
+      "result": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "15Ft-2uZHORNjTXgBTHxq2l3o2IvlflM8",
+        "title": "dashboard-data.json",
+        "file_name": "dashboard-data.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/15Ft-2uZHORNjTXgBTHxq2l3o2IvlflM8/view?usp=drivesdk",
+        "parent_id": "1aHHKRkbaqjn5EebbXgqyfiSKWIgc_87X",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "15Ft-2uZHORNjTXgBTHxq2l3o2IvlflM8",
+          "title": "dashboard-data.json",
+          "file_name": "dashboard-data.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/15Ft-2uZHORNjTXgBTHxq2l3o2IvlflM8/view?usp=drivesdk",
+          "parent_id": "1aHHKRkbaqjn5EebbXgqyfiSKWIgc_87X"
+        }
+      }
+    }
+  ],
+  "latestHandoff": "handoff-2026-11-29.json"
 }

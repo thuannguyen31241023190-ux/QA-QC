@@ -8,7 +8,7 @@ Bá Thành Chí Khang • Nhóm 7 • Ngày 22/11/2026
 
 | Task | Sản phẩm | Phần còn chờ |
 | --- | --- | --- |
-| T06 | Môi trường, tài khoản, dữ liệu, runner, hướng dẫn khôi phục | T01, SHA deploy và restore drill |
+| T06 | Môi trường, tài khoản, dữ liệu, runner, hướng dẫn khôi phục | SHA deploy, fixture dùng chung và restore drill |
 | T08 | Sổ lỗi/sự cố, quy trình và liên kết retest | Nhật ký T07, lỗi mới và review |
 | T11 | 7 đề xuất có căn cứ, ưu tiên và điều kiện kiểm chứng | T09 và nhóm chốt nguồn lực |
 | T13 | Dashboard tương tác cục bộ, JSON và CSV nguồn | Nhập T07 chính thức và review |
@@ -29,7 +29,7 @@ Bộ chính: 96 phép kiểm, lần đầu 95 PASS và một lỗi nhận phản
 
 | Mã | Việc còn chờ | Điều kiện |
 | --- | --- | --- |
-| P01 | Nhóm trưởng xác nhận phạm vi T01 và phiên bản deploy hiện tại | Chờ xác nhận |
+| P01 | Xác nhận phiên bản deploy hiện tại và đối chiếu điều kiện T01 | Chờ xác nhận |
 | P02 | Diễn tập backup và restore trên bản sao riêng | Chưa thực hiện |
 | P03 | Kiểm thử UI tương tác và responsive trên trình duyệt | Chưa thực hiện |
 | P04 | Nhận test case T05 và nhật ký T07 chính thức | Chờ đầu vào |
@@ -38,10 +38,21 @@ Bộ chính: 96 phép kiểm, lần đầu 95 PASS và một lỗi nhận phản
 | P07 | Nhập xuất kho hợp lệ và chặn xuất vượt tồn trên fixture riêng | Chưa thực hiện |
 | P08 | Xác nhận lịch nền tảng phiên bản và họp Walkthrough thật | Chưa thực hiện |
 | P09 | Chốt quyết định người xử lý và hạn cho QS01 đến QS09 | Chờ phiên |
-| P10 | Gửi báo cáo và chuyển trạng thái trên trang quản lý | Chưa gửi trên trang |
+| P10 | Gửi báo cáo và chuyển trạng thái trên trang quản lý | Đã bàn giao trên Jira 29/11 |
 
 ## 5 Trạng thái bàn giao
 
 Nhánh được sử dụng là ba-thanh-chi-khang; không tạo nhánh mới hoặc sửa sản phẩm của thành viên khác. Bản DOCX, dữ liệu và dashboard được đóng gói cùng mã nguồn tài liệu để review. Liên kết GitHub và Drive thực tế được ghi trong delivery-links.json khi thao tác lưu hoàn tất.
 
-Trang quản lý hiện yêu cầu đăng nhập để gửi báo cáo hoặc cập nhật trạng thái. Không tự đánh dấu Hoàn thành khi còn đầu vào phụ thuộc hoặc chưa có review. Mẫu báo cáo từng task trong report-drafts.json nêu rõ sản phẩm, bằng chứng và phần còn chờ để Khang gửi sau khi đăng nhập.
+Đã đọc được Jira qua phiên trình duyệt đăng nhập ngày 29/11; trạng thái bàn giao thực tế xem delivery-links.json. Không tự đánh dấu Hoàn thành khi còn đầu vào phụ thuộc hoặc chưa có review. Mẫu báo cáo từng task trong report-drafts.json nêu rõ sản phẩm, bằng chứng và phần còn chờ để đối chiếu khi cập nhật Jira.
+
+
+## Cập nhật bàn giao 29/11/2026 · BÀN GIAO
+
+Đối chiếu ngày 29/11/2026: T01 (KAN-1) hiện Done; tài liệu T01 cập nhật 28/11 xác định P01–P08. Đây là đối chiếu tài liệu và Jira, không phải chạy lại kiểm thử ngày 22/11. 127 Passed trong T01 là bộ local .NET 10.0.403 / BranchFlow_Test của Thuận; không cộng vào 108 kiểm tra HTTP/API và Web của Khang, không suy ra kết quả giao diện hoặc bản Azure hiện tại.
+
+Năm sản phẩm Khang được đối chiếu với KAN-5, KAN-7, KAN-9, KAN-12 và KAN-15; lưu vào thư mục Drive tương ứng trong mô tả Jira. Bản gói chung vẫn dùng để tải toàn bộ minh chứng. Đường dẫn và trạng thái thực tế được ghi tại delivery-links.json.
+
+Phần còn thiếu: xác nhận deployment/DB/fixture và khôi phục; kết quả T07, đánh giá T09, review nhóm, retest bản sửa nếu phát sinh và phiên Walkthrough thật. T01 không còn là việc chờ hoàn tất. Không báo cáo các phụ thuộc này đã xong.
+
+GitHub: lần thử đẩy nhánh ba-thanh-chi-khang ngày 29/11 vẫn thiếu xác thực Git (Cannot prompt / could not read Username). Các commit cục bộ và gói tải trên Drive được giữ đầy đủ; không ghi đã push khi remote chưa đổi.

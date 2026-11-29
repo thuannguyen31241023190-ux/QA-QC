@@ -49,3 +49,14 @@ Với KH-085, giữ nguyên bản ghi gốc để không xóa lịch sử. effec
 Bàn giao: bug-and-incident-register.csv, results.json, retest-and-web.json, effective-results.csv và runner. Kết quả HTTP mã 400/403/409 chỉ được tính đạt khi đó là mã kỳ vọng cho ca âm; không coi mọi HTTP 4xx là lỗi.
 
 Còn chờ: nhật ký T07 chính thức, lỗi phát sinh mới, bản sửa cần retest và review nhóm trưởng. Không có căn cứ ghi task đã nghiệm thu hoặc toàn hệ thống không có lỗi.
+
+
+## Cập nhật bàn giao 29/11/2026 · KAN-7
+
+Đối chiếu ngày 29/11/2026: T01 (KAN-1) hiện Done; tài liệu T01 cập nhật 28/11 xác định P01–P08. Đây là đối chiếu tài liệu và Jira, không phải chạy lại kiểm thử ngày 22/11. 127 Passed trong T01 là bộ local .NET 10.0.403 / BranchFlow_Test của Thuận; không cộng vào 108 kiểm tra HTTP/API và Web của Khang, không suy ra kết quả giao diện hoặc bản Azure hiện tại.
+
+KAN-6/T07 vẫn To Do và thư mục nhiệm vụ chưa có sản phẩm khi kiểm tra ngày 29/11. Sổ hiện có ghi sự cố KH-ENV-01 cùng kết quả kiểm tra lại, chưa có lỗi sản phẩm xác nhận. Giữ nguyên log gốc, không đổi timeout thành lỗi nghiệp vụ và không tạo bug chỉ để có số liệu.
+
+Khi nhận T07, nhập mã test case, phiên bản, môi trường, bước tái hiện, expected/actual, severity, người xử lý, bằng chứng và retest/regression theo mẫu hiện có. Quan sát Walkthrough chưa được họp xác nhận vẫn là câu hỏi. Chưa có bản sửa được bàn giao để retest.
+
+Bài tập kho ghi một integration test đạt bao phủ nhiều tình huống; không tách thành năm ca đạt. Kết quả local 127 của T01 là nguồn riêng và chỉ được dùng sau khi đối chiếu TRX, môi trường và phạm vi.

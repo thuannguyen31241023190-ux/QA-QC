@@ -6,7 +6,7 @@ Phạm vi là đồ án SQA/QC trên BranchFlow đã có MVP và đã triển kh
 
 ## 1 Kết quả chuẩn bị
 
-Đã xác minh truy cập Web và API, đăng nhập bốn vai trò, lập dữ liệu thử có thể tái sử dụng và hoàn tất vòng đời một đơn giả lập. Hồ sơ đủ để Thành tiếp tục thiết kế và thực thi ca trong phạm vi nhóm thống nhất. T06 vẫn cần nhóm trưởng xác nhận T01, SHA deploy và điều kiện khôi phục trước khi đóng task.
+Đã xác minh truy cập Web và API, đăng nhập bốn vai trò, lập dữ liệu thử có thể tái sử dụng và hoàn tất vòng đời một đơn giả lập. Hồ sơ đủ để Thành tiếp tục thiết kế và thực thi ca trong phạm vi nhóm thống nhất. T01 đã Done theo Jira ngày 29/11; T06 còn cần xác nhận SHA deploy, fixture dùng chung và điều kiện khôi phục trước khi đóng task.
 
 | Thành phần | Thông tin xác minh hoặc nguồn |
 | --- | --- |
@@ -68,3 +68,14 @@ Dữ liệu catalog và tồn kho được giữ nguyên. Đơn 369 giữ trạn
 Đối với restore drill, người quản trị DB xác minh backup hoặc Azure SQL PITR, phục hồi vào DB riêng, chạy kiểm tra tính toàn vẹn và smoke test trên bản sao. Chỉ ghi đạt khi có log thời điểm, nguồn backup, DB đích, kết quả đối chiếu và người xác nhận. Chưa thực hiện hoạt động này trong lượt hiện tại.
 
 Nguồn: https://github.com/TN13007/BranchFlow/tree/a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76/docs/mvp-scope.md ; docs/sprint5/Database-Demo-Operations.md tại cùng SHA; evidence/2026-11-22/results.json và retest-and-web.json. Không đưa bảng lương, điều chuyển, kiểm kê/duyệt hoặc kiểm tải mở rộng vào kết quả MVP.
+
+
+## Cập nhật bàn giao 29/11/2026 · KAN-5
+
+Đối chiếu ngày 29/11/2026: T01 (KAN-1) hiện Done; tài liệu T01 cập nhật 28/11 xác định P01–P08. Đây là đối chiếu tài liệu và Jira, không phải chạy lại kiểm thử ngày 22/11. 127 Passed trong T01 là bộ local .NET 10.0.403 / BranchFlow_Test của Thuận; không cộng vào 108 kiểm tra HTTP/API và Web của Khang, không suy ra kết quả giao diện hoặc bản Azure hiện tại.
+
+P01–P02: đã có tài khoản demo bốn vai trò và dữ liệu quyền chi nhánh trong minh chứng 22/11. P03–P05: có catalog và đơn 369 đã hủy, payload, audit và đối chiếu giá. P06–P07: có ảnh chụp dữ liệu tồn qua API và đối chiếu doanh thu; chưa kiểm chứng đầy đủ thao tác nhập/xuất kho trên demo. P08: chỉ kiểm tra ranh giới truy cập, chưa kiểm thử toàn bộ quản trị nhân sự.
+
+T01 yêu cầu tối thiểu hai chi nhánh, món đang bán/tạm ngưng, đơn hợp lệ/đã hủy và số tồn cho nhập/xuất. Không coi danh sách ba chi nhánh có quyền xem là đã kiểm thử nghiệp vụ cả ba. Cần Thành đọc lại catalog và tồn trước T07; không dùng lại ID/giá ngày 22/11 khi chưa đọc lại.
+
+Còn cần chủ triển khai xác nhận SHA binary Azure, cấu hình DB dùng chung và phương án khôi phục; dữ liệu món tạm ngưng và fixture nhập/xuất cần xác nhận. Hồ sơ môi trường đã có để review, nhưng chưa thể tuyên bố hoàn thành toàn bộ điều kiện T06. Không cần chờ xác định lại phạm vi T01.

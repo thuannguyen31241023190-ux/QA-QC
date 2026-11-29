@@ -67,3 +67,12 @@ Triển khai theo từng thay đổi độc lập, review trước khi hợp nh�
 Nhóm phê duyệt mục tiêu và ngưỡng trước khi đo; không cam kết tăng hiệu quả hay giảm lỗi theo phần trăm khi chưa có baseline. Kết quả 108 kiểm tra không phải mức độ hoàn thành của cả 39 FR lịch sử.
 
 Nguồn: evidence/2026-11-22/results.json, retest-and-web.json; tài liệu MVP tại https://github.com/TN13007/BranchFlow/tree/a7f0115b3fd8ac862bf6bceaa0c6ee6f420d6e76/docs/mvp-scope.md; quan sát chuẩn bị của Thành tại https://github.com/thuannguyen31241023190-ux/QA-QC/blob/nguyen-cong-thanh/bai-tap/walkthrough/ra-soat-luong-tao-don-thanh.md.
+
+
+## Cập nhật bàn giao 29/11/2026 · KAN-9
+
+Đối chiếu ngày 29/11/2026: T01 (KAN-1) hiện Done; tài liệu T01 cập nhật 28/11 xác định P01–P08. Đây là đối chiếu tài liệu và Jira, không phải chạy lại kiểm thử ngày 22/11. 127 Passed trong T01 là bộ local .NET 10.0.403 / BranchFlow_Test của Thuận; không cộng vào 108 kiểm tra HTTP/API và Web của Khang, không suy ra kết quả giao diện hoặc bản Azure hiện tại.
+
+Các đề xuất trong tài liệu là kế hoạch dựa trên giới hạn bằng chứng, sự cố truy cập và khả năng tái lập; chưa được triển khai hay xác nhận hiệu quả. Người chủ trì, effort và mức ưu tiên là đề xuất để nhóm review.
+
+KAN-7/T08 đã In Progress sau bàn giao; KAN-8/T09 vẫn To Do khi đối chiếu ngày 29/11. Thư mục T09 chưa có báo cáo. Cần Thuần bàn giao đánh giá T09 để liên kết nguyên nhân thực tế với từng đề xuất, chốt nguồn lực và ngưỡng đánh giá; không lấy giả định thay kết luận T09.

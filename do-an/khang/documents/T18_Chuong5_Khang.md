@@ -88,3 +88,12 @@ Nhóm BranchFlow (2026), Phạm vi MVP, mã nguồn tham chiếu a7f0115b3fd8ac8
 Nhóm 7 (2026), Nhật ký kiểm tra kỹ thuật ngày 22/11, results.json, retest-and-web.json và effective-results.csv, kèm bộ sản phẩm bàn giao.
 
 Nguyễn Công Thành (2026), Rà soát yêu cầu và mã luồng tạo đơn, quan sát chuẩn bị BT06 trên commit 8f56909e3088f2d9712ef65f5ddaab11275d64ea, https://github.com/thuannguyen31241023190-ux/QA-QC/blob/nguyen-cong-thanh/bai-tap/walkthrough/ra-soat-luong-tao-don-thanh.md.
+
+
+## Cập nhật bàn giao 29/11/2026 · KAN-15
+
+Đối chiếu ngày 29/11/2026: T01 (KAN-1) hiện Done; tài liệu T01 cập nhật 28/11 xác định P01–P08. Đây là đối chiếu tài liệu và Jira, không phải chạy lại kiểm thử ngày 22/11. 127 Passed trong T01 là bộ local .NET 10.0.403 / BranchFlow_Test của Thuận; không cộng vào 108 kiểm tra HTTP/API và Web của Khang, không suy ra kết quả giao diện hoặc bản Azure hiện tại.
+
+Chương 5 hiện là bản dự thảo có giải pháp, căn cứ, ưu tiên đề xuất, nguồn lực, cách đo và giới hạn. Không mô tả các giải pháp là đã triển khai hoặc đã cải thiện chất lượng khi chưa có phép đo sau thay đổi.
+
+Còn cần T07, T08, T09 và ý kiến review T11/T13 để chốt giải pháp theo kết quả đánh giá. T01 đã Done giúp cố định P01–P08, nhưng không thay đầu vào T09. Trước tích hợp báo cáo cuối, đối chiếu mã bảng/hình, số liệu và thuật ngữ với người tổng hợp; giữ 108 kiểm tra demo tách bộ 127 local của T01.

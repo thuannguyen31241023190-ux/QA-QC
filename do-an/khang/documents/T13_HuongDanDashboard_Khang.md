@@ -56,3 +56,14 @@ Cập nhật JSON/CSV nguồn rồi chạy lại build_handoff.py để sinh das
 Tệp nguồn: results.json; retest-and-web.json; effective-results.csv; dashboard-data.json. Dữ liệu đơn: BF-DEMO-01-20261122-0001 ở BF-DEMO-01, đã hủy; doanh thu sau hủy bằng mức trước lượt thử.
 
 Chưa hoàn tất: tích hợp T07 chính thức, UI tương tác và responsive, nhập xuất kho trên fixture riêng, thiết bị thật, tải và diễn tập khôi phục. Các phần này chưa được suy thành đạt từ kiểm tra HTTP. Dashboard là sản phẩm kỹ thuật đã tạo, còn cần nhóm review và cập nhật đầu vào để chốt T13.
+
+
+## Cập nhật bàn giao 29/11/2026 · KAN-12
+
+Đối chiếu ngày 29/11/2026: T01 (KAN-1) hiện Done; tài liệu T01 cập nhật 28/11 xác định P01–P08. Đây là đối chiếu tài liệu và Jira, không phải chạy lại kiểm thử ngày 22/11. 127 Passed trong T01 là bộ local .NET 10.0.403 / BranchFlow_Test của Thuận; không cộng vào 108 kiểm tra HTTP/API và Web của Khang, không suy ra kết quả giao diện hoặc bản Azure hiện tại.
+
+Dashboard hiện là sản phẩm chạy cục bộ với dữ liệu lịch sử 22/11: 108 phép kiểm kỹ thuật có kết quả hiệu lực PASS sau retest; không phải tỷ lệ đạt của toàn bộ P01–P08 hoặc kết quả T07 được duyệt. Số liệu raw 95 PASS + một lỗi phản hồi trong 96 phép kiểm vẫn được giữ.
+
+KAN-6/T07 và KAN-7/T08 chưa hoàn tất. Chưa có danh mục test case chính thức để xác định mẫu số Not Run/Blocked của toàn dự án; không tự đặt bằng 0 hoặc bịa số ca. Khi nhận đầu vào, phân tách theo đợt chạy, phiên bản, môi trường và nguồn; chỉ hợp nhất khi đã khử trùng mã ca.
+
+Không cộng 127 local Passed của T01 và một integration test kho vào 108 demo. Chưa nhập dữ liệu local vào dashboard vì chưa đối chiếu từng ca TRX. HTML, CSV và JSON được bàn giao cùng nhau để kiểm tra nguồn.

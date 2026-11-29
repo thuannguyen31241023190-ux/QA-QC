@@ -1,0 +1,46 @@
+NHÓM 7 · ĐỒ ÁN ĐẢM BẢO VÀ KIỂM SOÁT CHẤT LƯỢNG PHẦN MỀM
+Phạm vi và đối tượng kiểm thử BranchFlow
+Công việc T01 · Người phụ trách: Nguyễn Đặng Hòa Thuận · Ngày cập nhật: 28/11/2026
+Tài liệu xác định các chức năng dự kiến kiểm thử của BranchFlow, giới hạn triển khai và điều kiện cần chuẩn bị. Phạm vi này là cơ sở để xây dựng yêu cầu chất lượng, lập kế hoạch và thiết kế các trường hợp kiểm thử tiếp theo.
+1. Đối tượng và mục tiêu
+BranchFlow là hệ thống quản lý hoạt động cửa hàng đồ uống theo chi nhánh. Đối tượng xem xét gồm các chức năng đăng nhập, phân quyền, quản lý menu, đơn hàng, kho, doanh thu và thông tin nhân viên. Bốn vai trò dự kiến là Owner, Admin Tổng, Admin Chi nhánh và Employee.
+Nhóm tập trung kiểm tra tính đúng đắn của nghiệp vụ, ranh giới quyền theo vai trò và chi nhánh, tính nhất quán của dữ liệu và khả năng sử dụng các chức năng trong phạm vi đã chọn.
+2. Các chức năng dự kiến kiểm thử
+P01 · Đăng nhập và phiên làm việc
+Vai trò: Bốn vai trò. Đăng nhập hợp lệ, thông tin sai, đăng xuất và phiên hết hạn.
+P02 · Phân quyền và chi nhánh
+Vai trò: Bốn vai trò. Kiểm tra chức năng được phép, truy cập trái quyền và dữ liệu giữa các chi nhánh.
+P03 · Menu
+Vai trò: Employee và quản trị viên. Kiểm tra món, kích cỡ, topping và trạng thái bán tại chi nhánh.
+P04 · Tạo và tra cứu đơn
+Vai trò: Employee. Kiểm tra dữ liệu đơn, giá, số lượng, topping và quyền xem đơn.
+P05 · Sửa và hủy đơn
+Vai trò: Quản trị viên; Owner xem. Kiểm tra lý do sửa hoặc hủy, lịch sử và giới hạn theo chi nhánh.
+P06 · Nhập và xuất kho
+Vai trò: Quản trị viên, Employee được cấp quyền; Owner xem. Kiểm tra số tồn, lịch sử giao dịch, chặn tồn âm và quyền thao tác.
+P07 · Doanh thu
+Vai trò: Owner và quản trị viên. Đối chiếu doanh thu theo ngày và chi nhánh; loại đơn đã hủy.
+P08 · Chi nhánh và nhân viên
+Vai trò: Admin Tổng và Admin Chi nhánh. Kiểm tra thông tin, phân công và quyền chỉnh sửa trong phạm vi được giao.
+3. Giới hạn phạm vi
+Đợt này chưa kiểm thử bảng lương, điều chuyển nhân viên, kiểm kê và duyệt phiếu, quy trình báo sai nhiều bước, dashboard nâng cao hoặc kiểm thử tải mở rộng. Thanh toán trực tuyến, tích điểm, ứng dụng di động riêng và kết nối POS không thuộc phạm vi hiện tại. Nghiệp vụ bán hàng không tự động trừ kho; nhập và xuất kho được thực hiện thủ công.
+4. Môi trường và dữ liệu
+Các kiểm tra được thực hiện trên máy tính với .NET 10.0.403, SQL Server Express và cơ sở dữ liệu thử BranchFlow_Test. Cần chuẩn bị dữ liệu giả lập và tài khoản cho bốn vai trò trước khi thực hiện kiểm thử theo kế hoạch. Phiên bản hệ thống dùng chung, quyền truy cập và dữ liệu cho từng thành viên vẫn cần được xác nhận.
+5. Kết quả kiểm tra đã có
+Bộ kiểm thử chạy trên môi trường thử có 127 trường hợp đạt, không có trường hợp thất bại hoặc bỏ qua; trong đó có 5 trường hợp kiểm thử tích hợp với cơ sở dữ liệu. Tệp kết quả t01-with-sql.trx được lưu cùng tài liệu này. Kết quả chỉ phản ánh những trường hợp đã chạy và chưa thay thế kiểm thử toàn bộ giao diện hoặc nghiệm thu hệ thống.
+Bài tập kiểm soát chất lượng kho là căn cứ tham khảo cho các tình huống nhập, xuất, vượt tồn và xử lý đồng thời. Tài liệu chuẩn bị Walkthrough luồng tạo đơn cung cấp câu hỏi để xem xét dữ liệu đầu vào, quyền và giá. Kế hoạch Walkthrough chưa phải biên bản của một phiên đã diễn ra.
+6. Công việc tiếp theo
+Xác định yêu cầu chất lượng và tiêu chí đánh giá cho các chức năng trong phạm vi.
+Chuẩn bị môi trường, tài khoản và dữ liệu thử phù hợp với từng vai trò.
+Thiết kế, thực hiện các trường hợp kiểm thử; lưu kết quả và minh chứng theo từng công việc.
+Đối chiếu ngày thi để xác nhận hạn nộp đồ án; hạn nội bộ của T01 là 20/11/2026 đã qua.
+7. Điều kiện triển khai và ghi nhận kết quả
+Trước khi kiểm thử, nhóm cần thống nhất bản hệ thống được sử dụng, kiểm tra khả năng truy cập và chuẩn bị tài khoản theo từng vai trò. Dữ liệu thử cần có ít nhất hai chi nhánh, các món đang bán và tạm ngưng, đơn hợp lệ và đơn đã hủy, cùng số tồn đủ để kiểm tra nhập và xuất. Những dữ liệu này là điều kiện cần chuẩn bị, chưa được xác nhận là đã có trên môi trường dùng chung.
+Với mỗi trường hợp kiểm thử, ghi điều kiện ban đầu, các bước thực hiện, kết quả mong đợi, kết quả thực tế và đường dẫn minh chứng. Trường hợp chưa thực hiện được ghi Chưa chạy hoặc Bị chặn; chỉ đánh Đạt khi kết quả thực tế phù hợp với kết quả mong đợi.
+Phạm vi P01–P08 là căn cứ để chuẩn bị công việc tiếp theo. Kết quả 127 trường hợp ở mục 5 không đồng nghĩa toàn bộ các tình huống trong phạm vi đã được kiểm thử. Các điểm chưa xác nhận cần được tiếp tục theo dõi trong quá trình chuẩn bị môi trường và thực hiện kiểm thử.
+Tài liệu tham khảo
+Tài liệu đề xuất đề tài và Project Charter tuần 1 của nhóm.
+Hướng dẫn thực hiện đồ án học phần Đảm bảo và Kiểm soát Chất lượng Phần mềm.
+Báo cáo kiểm soát chất lượng chức năng quản lý kho của Nhóm 7.
+Tài liệu chuẩn bị Walkthrough luồng tạo đơn của Nhóm 7.
+Tệp kết quả kiểm thử t01-with-sql.trx.

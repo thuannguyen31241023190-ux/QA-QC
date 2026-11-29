@@ -2,57 +2,72 @@
   {
     "task_id": "T06",
     "author": "Bá Thành Chí Khang",
-    "summary": "Đã xác minh bốn vai trò qua HTTP/API và form Web, lập cấu hình môi trường, danh mục tài khoản không lộ mật khẩu, dữ liệu thử, runner và hướng dẫn khôi phục. Tạo và hủy đúng đơn BF-DEMO-01-20261122-0001; không thay đổi catalog hoặc tồn kho. Còn chờ T01, xác nhận SHA deploy và restore drill.",
+    "summary": "Đã xác minh bốn vai trò qua HTTP/API và form Web, lập cấu hình môi trường, danh mục tài khoản không lộ mật khẩu, dữ liệu thử, runner và hướng dẫn khôi phục. Tạo và hủy đúng đơn BF-DEMO-01-20261122-0001; không thay đổi catalog hoặc tồn kho. T01 đã Done; còn xác nhận SHA deploy và restore drill.",
     "github_url": "",
-    "drive_url": "https://docs.google.com/document/d/1VsD3QHkxGKPiEatZqhFzRpe2xfYYfOwE/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+    "drive_url": "https://drive.google.com/file/d/1VsD3QHkxGKPiEatZqhFzRpe2xfYYfOwE/view",
     "suggested_status": "Đang làm hoặc Bị chặn; chưa Hoàn thành",
-    "submission": "NOT_SUBMITTED",
+    "submission": "SUBMITTED_ON_JIRA_2026-11-29",
     "github_pending_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
-    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ"
+    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ",
+    "jira_url": "https://qaqcg7.atlassian.net/browse/KAN-5",
+    "actual_status": "In Progress",
+    "drive_folder": "https://drive.google.com/drive/folders/1QydsmY-9pytXX09x9FRdGzoQ_2Z_boJS"
   },
   {
     "task_id": "T08",
     "author": "Bá Thành Chí Khang",
     "summary": "Đã lập Bug Report và sổ sự cố, giữ nhật ký KH-085 và retest RT-002 đúng 409. Chưa xác nhận bug nghiệp vụ trong mẫu. Bộ chính có 95/96 đạt lần đầu và 96/96 sau retest; 12 phép kiểm Web HTTP bổ sung đạt. Còn chờ nhật ký T07 chính thức và review; không coi timeout hoặc 429 là bug đã xác nhận.",
     "github_url": "",
-    "drive_url": "https://docs.google.com/document/d/1UIeq7REuuvYg44msOBj2sLIjIOCGhFR_/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+    "drive_url": "https://drive.google.com/file/d/1UIeq7REuuvYg44msOBj2sLIjIOCGhFR_/view",
     "suggested_status": "Đang làm hoặc Bị chặn; chưa Hoàn thành",
-    "submission": "NOT_SUBMITTED",
+    "submission": "SUBMITTED_ON_JIRA_2026-11-29",
     "github_pending_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
-    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ"
+    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ",
+    "jira_url": "https://qaqcg7.atlassian.net/browse/KAN-7",
+    "actual_status": "In Progress",
+    "drive_folder": "https://drive.google.com/drive/folders/1A0I4PcPyMMqzZaJK0up-TC8TatywqXbB"
   },
   {
     "task_id": "T11",
     "author": "Bá Thành Chí Khang",
     "summary": "Đã lập bảy đề xuất có căn cứ, ưu tiên, người dự kiến và tiêu chí kiểm chứng. Phân biệt quan sát đọc mã với lỗi thực thi; chưa khẳng định hiệu quả đã đạt. Còn chờ T09 và nhóm chốt nguồn lực, ưu tiên.",
     "github_url": "",
-    "drive_url": "https://docs.google.com/document/d/1A6aKDdvBa_0qwXQ9hY196iBgWAclV7Hi/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+    "drive_url": "https://drive.google.com/file/d/1A6aKDdvBa_0qwXQ9hY196iBgWAclV7Hi/view",
     "suggested_status": "Đang làm hoặc Bị chặn; chưa Hoàn thành",
-    "submission": "NOT_SUBMITTED",
+    "submission": "SUBMITTED_ON_JIRA_2026-11-29",
     "github_pending_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
-    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ"
+    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ",
+    "jira_url": "https://qaqcg7.atlassian.net/browse/KAN-9",
+    "actual_status": "In Progress",
+    "drive_folder": "https://drive.google.com/drive/folders/1E19K-SE-4pAYnsrMitsNZFbSwqonYF36"
   },
   {
     "task_id": "T13",
     "author": "Bá Thành Chí Khang",
     "summary": "Đã tạo dashboard.html tự chứa có lọc, tìm kiếm và xuất CSV; có JSON/CSV nguồn và hướng dẫn tính. 108 phép kiểm kỹ thuật có kết quả cuối đạt; giữ riêng retest và lượt chuẩn bị, không đồng nhất 108 với bộ T05. Còn chờ tích hợp T07 chính thức và review.",
     "github_url": "",
-    "drive_url": "https://docs.google.com/document/d/1V-7qCg-1s59l_UUpdz4ao26tEyAqGE90/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+    "drive_url": "https://drive.google.com/file/d/1V-7qCg-1s59l_UUpdz4ao26tEyAqGE90/view",
     "suggested_status": "Đang làm hoặc Bị chặn; chưa Hoàn thành",
-    "submission": "NOT_SUBMITTED",
+    "submission": "SUBMITTED_ON_JIRA_2026-11-29",
     "github_pending_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
-    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ"
+    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ",
+    "jira_url": "https://qaqcg7.atlassian.net/browse/KAN-12",
+    "actual_status": "In Progress",
+    "drive_folder": "https://drive.google.com/drive/folders/1aHHKRkbaqjn5EebbXgqyfiSKWIgc_87X"
   },
   {
     "task_id": "T18",
     "author": "Bá Thành Chí Khang",
     "summary": "Đã soạn Chương 5 với căn cứ, giải pháp, thứ tự triển khai, trách nhiệm đề xuất, chỉ số, rollback và giới hạn. Chưa mô tả đề xuất là đã triển khai. Còn chờ T09, quyết định nguồn lực và đồng bộ báo cáo.",
     "github_url": "",
-    "drive_url": "https://docs.google.com/document/d/1H8FDcH20nJHFUQVUifx-lWr-R-GITfeX/edit?usp=drivesdk&ouid=100415567631085360920&rtpof=true&sd=true",
+    "drive_url": "https://drive.google.com/file/d/1H8FDcH20nJHFUQVUifx-lWr-R-GITfeX/view",
     "suggested_status": "Đang làm hoặc Bị chặn; chưa Hoàn thành",
-    "submission": "NOT_SUBMITTED",
+    "submission": "SUBMITTED_ON_JIRA_2026-11-29",
     "github_pending_url": "https://github.com/thuannguyen31241023190-ux/QA-QC/tree/ba-thanh-chi-khang/do-an/khang",
-    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ"
+    "github_status": "Chưa push do thiếu xác thực; có commit cục bộ",
+    "jira_url": "https://qaqcg7.atlassian.net/browse/KAN-15",
+    "actual_status": "In Progress",
+    "drive_folder": "https://drive.google.com/drive/folders/1_-fE9X_HaQSX2P_yWMxUwgvDVLRBPnvi"
   },
   {
     "task_id": "BT07",
