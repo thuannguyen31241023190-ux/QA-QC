@@ -188,7 +188,7 @@
       }
     }
   ],
-  "githubPush": "BLOCKED: local Git authentication missing; browser artifact upload to be attempted",
+  "githubPush": "Verified on origin/ba-thanh-chi-khang at e23c8e015db54bf1331e19da034e74c52470ebd7",
   "scope": "108 historical demo technical checks on 2026-11-22; 127 local T01 checks excluded",
   "dependencies": {
     "T01": "Done (observed 29/11)",
@@ -197,5 +197,6 @@
   },
   "dashboard": "https://drive.google.com/file/d/1KUIAY33NQTpMori8lkU9hFBVqdrOXRPF/view",
   "walkthrough": "Preparation only; actual meeting not held",
-  "package": "https://drive.google.com/file/d/1e_V_aMvNItggsLnkfTzU6QmF5GDe5feW/view"
+  "package": "https://drive.google.com/file/d/1e_V_aMvNItggsLnkfTzU6QmF5GDe5feW/view",
+  "githubDeliverablesCommit": "e23c8e015db54bf1331e19da034e74c52470ebd7"
 }

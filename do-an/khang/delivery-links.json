@@ -152,7 +152,7 @@
   },
   "dashboard": "https://drive.google.com/file/d/1KUIAY33NQTpMori8lkU9hFBVqdrOXRPF/view?usp=drivesdk",
   "trackerSubmission": "VERIFIED: five project reports plus BT07 report submitted and read back on legacy webtask; five project tasks and BT07 Đang làm. Five Jira comments and In Progress verified.",
-  "githubPush": "Full local files/commits not pushed: Git authentication missing; Chrome file upload disabled. Browser index commit succeeded.",
+  "githubPush": "Verified on origin/ba-thanh-chi-khang at e23c8e015db54bf1331e19da034e74c52470ebd7",
   "localCommit": "0646cc2",
   "package": "https://drive.google.com/file/d/1e_V_aMvNItggsLnkfTzU6QmF5GDe5feW/view?usp=drivesdk",
   "jiraTasks": [
@@ -345,5 +345,6 @@
   "latestHandoff": "handoff-2026-11-29.json",
   "githubIndex": "https://github.com/thuannguyen31241023190-ux/QA-QC/blob/ba-thanh-chi-khang/do-an/khang/BAN_GIAO_2026-11-29.md",
   "githubIndexCommit": "78eb0c2f3cfa6ba53ca6590fb3adb34037a38b6c",
-  "receipt": "RECEIPT_2026-11-29.json"
+  "receipt": "RECEIPT_2026-11-29.json",
+  "githubDeliverablesCommit": "e23c8e015db54bf1331e19da034e74c52470ebd7"
 }
