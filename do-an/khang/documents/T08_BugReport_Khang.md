@@ -1,6 +1,6 @@
 # T08 Báo cáo lỗi và theo dõi kiểm tra lại
 
-Người phụ trách Bá Thành Chí Khang • Nhóm 7 • Ngày tổng hợp 22/11/2026
+Bá Thành Chí Khang, Nhóm 7. Cập nhật 05/12/2026.
 
 Phạm vi là đồ án SQA/QC trên BranchFlow đã có MVP và đã triển khai. Kết quả dưới đây là kiểm tra kỹ thuật bằng HTTP/API và form Web trả HTML từ máy chủ, không phải nghiệm thu người dùng hoặc kiểm thử giao diện tương tác.
 
@@ -19,7 +19,7 @@ Chưa xác nhận lỗi nghiệp vụ từ lượt HTTP/API này. Bộ chính c�
 
 ## 3 KH ENV 01 Gián đoạn phản hồi
 
-Môi trường: API Azure public, tài khoản demo.employee.a. Lượt đầu không nhận phản hồi đăng nhập trong thời hạn 45 giây. Tại KH-085, POST /api/orders/369/report trên đơn đã hủy không nhận được mã HTTP; ghi nhận khoảng 18,6 giây. Không ghi nhận 5xx, không có log máy chủ để xác định lớp gây lỗi.
+Môi trường: API Azure demo, vai trò Employee. Lượt đầu không nhận phản hồi đăng nhập trong thời hạn 45 giây. Tại KH-085, POST /api/orders/369/report trên đơn đã hủy không nhận được mã HTTP; ghi nhận khoảng 18,6 giây. Không ghi nhận 5xx, không có log máy chủ để xác định lớp gây lỗi.
 
 Kỳ vọng: đăng nhập có kết quả xác định; đơn đã hủy bị từ chối báo sai bằng 409. Thực tế kiểm tra lại: Employee đăng nhập được; RT-002 trả 409 với thông báo chỉ có thể báo sai đơn đã hoàn tất. Trạng thái theo dõi: không còn tái hiện trong lần kiểm tra lại, chưa xác nhận nguyên nhân.
 
@@ -36,27 +36,24 @@ Khi nhận kết quả T07, đối chiếu ca kiểm thử và phiên bản. M�
 | Mới | Đã có bước tái hiện và minh chứng |
 | Đã xác nhận | Nhóm tái hiện và chấp nhận sai lệch so với yêu cầu |
 | Đang xử lý | Có người phụ trách và phương án |
-| Chờ kiểm thử lại | Có bản sửa với SHA hoặc release ID |
+| Chờ kiểm thử lại | Có bản sửa với mã bản phát hành |
 | Đóng | Kiểm tra lại đạt và có xác nhận review |
 | Mở lại | Bản sửa chưa đạt hoặc hồi quy |
 
 Mức độ mô tả tác động: Critical nếu chặn nghiệp vụ cốt lõi hoặc vi phạm dữ liệu nghiêm trọng; Major nếu một luồng quan trọng sai nhưng có cách tránh; Minor nếu tác động cục bộ. Ưu tiên là thứ tự sửa theo rủi ro và nguồn lực, không tự đồng nhất với mức độ. Nhóm cần phê duyệt quy ước trước khi áp dụng chính thức.
 
-## 5 Kiểm tra lại và tài liệu bàn giao
+## 5 Đối chiếu kết quả T07
 
-Với KH-085, giữ nguyên bản ghi gốc để không xóa lịch sử. effective-results.csv nối KH-085 với RT-002 và hiển thị kết quả mới nhất. Nhật ký initial-attempt và rate-limited-attempt là các lần chuẩn bị, không cộng vào mẫu số 108 của dashboard.
+Đợt T07 local ngày 29/11 có 47 ca, gồm 39 Pass, 0 Fail, 4 Blocked và 4 Not Run. Bộ tự động đi kèm có 126 đạt và 2 thất bại trên tổng số 128. Hai bài test thất bại cùng thuộc hồ sơ BUG-T07-01. Sổ T08 ghi riêng sự cố KH-ENV-01 và lỗi dữ liệu thử BUG-T07-01.
 
-Bàn giao: bug-and-incident-register.csv, results.json, retest-and-web.json, effective-results.csv và runner. Kết quả HTTP mã 400/403/409 chỉ được tính đạt khi đó là mã kỳ vọng cho ca âm; không coi mọi HTTP 4xx là lỗi.
+BUG-T07-01 xuất hiện trên BranchFlow_Test khi đồng hồ cố định của hai bài test dùng ngày 07/11, trước ngày hiệu lực phân công 10/11. Truy vấn trả tập rỗng. Nhật ký T07 ghi các ca kiểm tra quyền và doanh thu tương ứng đã đạt trong đợt chạy API. Minor và P3 là mức đề xuất, người sửa fixture chờ phân công.
 
-Còn chờ: nhật ký T07 chính thức, lỗi phát sinh mới, bản sửa cần retest và review nhóm trưởng. Không có căn cứ ghi task đã nghiệm thu hoặc toàn hệ thống không có lỗi.
+BUG-T07-01 đang chờ bản sửa. Khi fixture có bản cập nhật, chạy lại hai bài test thất bại rồi chạy hồi quy quyền và doanh thu trên cùng cấu hình thử. Ghi bản phát hành, kết quả và minh chứng trước khi trình đóng.
 
+## 6 Theo dõi KH-ENV-01 và bàn giao
 
-## Cập nhật bàn giao 29/11/2026 · KAN-7
+KH-085 ghi nhận mất phản hồi lúc 17:55:03 ngày 22/11/2026 (UTC+7). RT-002 nhận 409 lúc 17:55:57 cùng ngày. Bản gốc giữ nguyên. Một lần kiểm tra lại đạt giúp xác nhận hành vi 409, còn nguyên nhân gián đoạn vẫn cần đối chiếu log. Khang theo dõi hồ sơ, đầu mối vận hành chờ xác nhận.
 
-Đối chiếu ngày 29/11/2026: T01 (KAN-1) hiện Done; tài liệu T01 cập nhật 28/11 xác định P01–P08. Đây là đối chiếu tài liệu và Jira, không phải chạy lại kiểm thử ngày 22/11. 127 Passed trong T01 là bộ local .NET 10.0.403 / BranchFlow_Test của Thuận; không cộng vào 108 kiểm tra HTTP/API và Web của Khang, không suy ra kết quả giao diện hoặc bản Azure hiện tại.
+Sổ CSV ghi môi trường, bước thao tác, kỳ vọng, kết quả, tác động, ưu tiên và trạng thái của từng hồ sơ. Các quan sát Walkthrough tiếp tục chờ xác minh. Bản cập nhật 05/12 đề nghị nhóm rà soát phân loại và xác nhận người xử lý.
 
-KAN-6/T07 vẫn To Do và thư mục nhiệm vụ chưa có sản phẩm khi kiểm tra ngày 29/11. Sổ hiện có ghi sự cố KH-ENV-01 cùng kết quả kiểm tra lại, chưa có lỗi sản phẩm xác nhận. Giữ nguyên log gốc, không đổi timeout thành lỗi nghiệp vụ và không tạo bug chỉ để có số liệu.
-
-Khi nhận T07, nhập mã test case, phiên bản, môi trường, bước tái hiện, expected/actual, severity, người xử lý, bằng chứng và retest/regression theo mẫu hiện có. Quan sát Walkthrough chưa được họp xác nhận vẫn là câu hỏi. Chưa có bản sửa được bàn giao để retest.
-
-Bài tập kho ghi một integration test đạt bao phủ nhiều tình huống; không tách thành năm ca đạt. Kết quả local 127 của T01 là nguồn riêng và chỉ được dùng sau khi đối chiếu TRX, môi trường và phạm vi.
+Nguồn đối chiếu [Kết quả gốc KH-085](https://drive.google.com/file/d/1ZVUa_Scz-Q7GmZyQrW8_rTOEaQlpiLJU/view) · [Retest RT-002](https://drive.google.com/file/d/16622T54o0JCKfB5_OjZJKWbZ_lwHubT0/view) · [Nhật ký T07](https://drive.google.com/file/d/1PeM4W7vDuJXivfh80AF5gD9Md6gleCje/view) · [TRX T07](https://drive.google.com/file/d/1hpcpWjbMTb_oOzAFKzsBvYnzy8EoB4Rc/view) · [Sổ T08](https://drive.google.com/file/d/1OuqKttrDeTBmaIcqkhftTlQfGJ_BeNcS/view)
